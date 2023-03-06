@@ -19,7 +19,7 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 | Hébergement Cloud |Modèle |Les + |Les -|Aspect Green-IT |Aspect Financier |Pourquoi celui-ci?|
 | --- | ------ |---------|----------------|------------|-----------|------|
 | Microsoft Azure | Paas/ Saas/ Iaas |
-| Digital Ocean | Iaas |
+| Digital Ocean | Iaas |fiable, économique, performances élevées dus à des SSD, poossibilité de répartir la charge de travail sur plusieurs serveurs|support technique limité, limitation de l'infrastructure, localisation limitée|---|----| facile à utiliser, fournit des outils pour automatiser le déploiement et la gestion d'applications |
 | Heroku| Paas |Config et Maintenance automatique |Un peu plus cher que ses concurents|pas de contrôle sur l’infrastructure sous-jacente|--|facile à utiliser|
 | Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs, ok pour site web simple et ne nécessitent pas beaucoup de ressources|Pas adapté à des applications plus complexes ou les charges de travail à forte intensité de données.|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
