@@ -17,9 +17,10 @@
     | Digital Ocean | Text |
     | Heroku|
     | Viaduc|
-viaduc
-    * Justification du choix posé
-    * Traduction du choix d'architecture en schéma réseau
+* Les différents candidats
+    * fghjk
+* Justification du choix posé
+* Traduction du choix d'architecture en schéma réseau
 ### 4. Choix des solutions d'hébergement
     * Détermination des critères de choix en regard des besoins
     * Identification des solutions possibles
