@@ -8,11 +8,9 @@
 
 il existe plusieurs architechture de cloud computing que nous allons brièvement décrire ici:
 
-* Saas ou Software as a service:
-* Paas ou Plateform as a service:
+* Saas ou Software as a service: Il s'agit d'un modèle où l'utilisateur accède à l'application depuis internet sans avoir à installer l'application. Le Saas fonctionne grâce à un système d’abonnement pour pouvoir utiliser l'application. Du fait que l'application est sur un serveur distant plutôt que sur la machine de l'utilisateur permet de conserver une version à jour la plupart du temps. P/ex Office [6]
+* Paas ou Plateform as a service: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. `Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.`[7]
 * Iaas ou Infrastructure as a service:
-
-
 
 
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT |Aspect Financier | Pourquoi |
@@ -48,9 +46,10 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 * modèle de développement durable  
 
 ## Sources / Bibliographie
-* [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud)
-* [Service d'hébergement cloud Viaduc](https://www.hebergeur.net/verifier-domaine.html?search=woodytoys)
-* [Service d'hébergement cloud Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE)
-* [Service d'hébergement cloud Heroku](https://www.heroku.com/)
-* [Service d'hébergement cloud Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
-* [global techradar/ quest ce que le cloud computing](https://global.techradar.com/fr-fr/news/quest-ce-que-le-cloud-computing)
+1.  [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud)
+2. [Service d'hébergement cloud Viaduc](https://www.hebergeur.net/verifier-domaine.html?search=woodytoys)
+3.  [Service d'hébergement cloud Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE)
+4.  [Service d'hébergement cloud Heroku](https://www.heroku.com/)
+5.  [Service d'hébergement cloud Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
+6. [global techradar/ quest ce que le cloud computing](https://global.techradar.com/fr-fr/news/quest-ce-que-le-cloud-computing)
+7.  [Chat GPT Saas explained](https://chat.openai.com/chat/ae702fdc-3060-4e8c-963b-46c18565be39)
