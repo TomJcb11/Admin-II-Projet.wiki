@@ -17,7 +17,7 @@
     | Digital Ocean | Text |
     | Heroku|
     | Viaduc|
-* viaduc
+    * viaduc
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
 4. Choix des solutions d'hébergement
