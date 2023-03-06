@@ -20,8 +20,8 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 | --- | ------ |---------|----------------|------------|-----------|------|
 | Microsoft Azure | Paas/ Saas/ Iaas |
 | Digital Ocean | Iaas |
-| Heroku| Paas |Config et Maintenance automatique |---|un peu plus cher que ses concurents|pas de contrôle sur l’infrastructure sous-jacente|facile à utiliser|
-| Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs|--|Très orienté Green-IT|20€ /an|---|Réduire l’empreinte écologique et Réduire ses coûts
+| Heroku| Paas |Config et Maintenance automatique |Un peu plus cher que ses concurents|pas de contrôle sur l’infrastructure sous-jacente|--|facile à utiliser|
+| Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs, ok pour site web simple et ne nécessitent pas beaucoup de ressources|Pas adapté à des applications plus complexes ou les charges de travail à forte intensité de données.|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
 * Les différents candidats
     * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
