@@ -11,10 +11,10 @@
 3. Identification des choix architecturaux à poser :
     * Discussion des alternatives possibles sur base de plusieurs aspect: 
 
-| Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
-| --- | ----------- |-------------|----------------|------------|
-| Header | Title |
-| Paragraph | Text |
+    | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
+    | --- | ----------- |-------------|----------------|------------|
+    | Header | Title |
+    | Paragraph | Text |
 
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
