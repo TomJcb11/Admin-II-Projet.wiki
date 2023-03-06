@@ -18,8 +18,8 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 
 | Hébergement Cloud |Modèle |Particularité |Aspect Green-IT |Aspect Financier | Pourquoi |
 | --- | ------ |---------|----------------|------------|-----------|
-| Microsoft Azure | Paas / Saas / Iaas |
-| Digital Ocean | Text |
+| Microsoft Azure | Paas/ Saas/ Iaas |
+| Digital Ocean | Iaas |
 | Heroku| Paas |
 | Viaduc|-----|Économie sur le refroidissement des serveurs|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
