@@ -19,6 +19,8 @@
     | Viaduc|
 * Les différents candidats
     * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html)
+    * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
+
 
 * Justification du choix posé
 * Traduction du choix d'architecture en schéma réseau
