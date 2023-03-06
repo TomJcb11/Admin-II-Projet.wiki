@@ -12,16 +12,17 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 * **Paas** ou _**P**lateform **a**s **a** **s**ervice_: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. > Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.[7]
 * **Iaas** ou _**I**nfrastructure **a**s **a** **s**ervice_: Il s'agit d'un modèle où un fournisseur de services cloud met à disposition des clients une infrastructure informatique à la demande. Dans un modèle IaaS, les clients louent des ressources informatiques telles que des serveurs, du stockage et des réseaux auprès du fournisseur de services cloud. Les clients peuvent utiliser ces ressources pour héberger des applications, des sites web, des bases de données et d'autres charges de travail.
 
-La différence entre Saas et Iaas est que le Saas fournit une infrastructure finie mais pas modulable tandis que Iaas fournit une infrastructure modulable mais il sera nécessaire d'en gérer tous les aspects. 
-`En résumé, le modèle SaaS est un service de logiciel, tandis que le modèle IaaS est un service d'infrastructure. Dans le modèle SaaS, l'utilisateur final consomme directement l'application fournie, tandis que dans le modèle IaaS, les clients ont un contrôle plus granulaire sur l'infrastructure et doivent gérer les systèmes d'exploitation et les applications eux-mêmes.`
+   La différence entre Saas et Iaas est que le Saas fournit une infrastructure finie mais pas modulable tandis que Iaas fournit une infrastructure modulable mais il sera nécessaire d'en gérer tous les aspects. 
 
+`En résumé, le modèle **SaaS** est un **service de logiciel**, tandis que le modèle **IaaS** est un **service d'infrastructure**. Dans le modèle SaaS, l'utilisateur final consomme directement l'application fournie, tandis que dans le modèle IaaS, les clients ont un contrôle plus granulaire sur l'infrastructure et doivent gérer les systèmes d'exploitation et les applications eux-mêmes.`
 
-    | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT |Aspect Financier | Pourquoi |
-    | --- | ------ |---------|----------------|------------|-----------|
-    | Microsoft Azure | Title |
-    | Digital Ocean | Text |
-    | Heroku|
-    | Viaduc|-----|Économie sur le refroidissement des serveurs|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
+| Hébergement Cloud |Modèle |Particularité |Aspect Green-IT |Aspect Financier | Pourquoi |
+| --- | ------ |---------|----------------|------------|-----------|
+| Microsoft Azure | Title |
+| Digital Ocean | Text |
+| Heroku|
+| Viaduc|-----|Économie sur le refroidissement des serveurs|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
+
 * Les différents candidats
     * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
 
