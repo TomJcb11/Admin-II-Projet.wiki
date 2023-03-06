@@ -10,15 +10,13 @@
 2. Identification des besoins techniques découlant de l'étape précédente
 3. Identification des choix architecturaux à poser :
     * Discussion des alternatives possibles sur base de plusieurs aspect: 
-
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
     | --- | ----------- |-------------|----------------|------------|
     | Microsoft Azure | Title |
     | Digital Ocean | Text |
     | Heroku|
     | Viaduc|
-         *  Viaduc
-fe
+* viaduc
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
 4. Choix des solutions d'hébergement
