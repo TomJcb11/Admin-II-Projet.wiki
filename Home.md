@@ -14,7 +14,15 @@
 * Mise en place des services conteneurisé sur l’hébergement choisi
 ### 2. Identification des besoins techniques découlant de l'étape précédente
 ### 3. Identification des choix architecturaux à poser
-* Discussion des alternatives possibles sur base de plusieurs aspect: 
+
+il existe plusieurs architechture de cloud computing que nous allons brièvement décrire ici:
+
+* Saas ou Software as a service:
+* Paas ou Plateform as a service:
+* Iaas ou Infrastructure as a service:
+
+
+
 
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT |Aspect Financier | Pourquoi |
     | --- | ------ |---------|----------------|------------|-----------|
@@ -38,10 +46,10 @@
 * Justification du choix posé
 * Traduction du choix d'architecture en schéma réseau
 ### 4. Choix des solutions d'hébergement
-    * Détermination des critères de choix en regard des besoins
-    * Identification des solutions possibles
-    * Classification des solutions identifiées en regard des critères, **sur base d'éléments factuels référencés**
-    * Présentation du choix et justification de la solution sélectionnée
+* Détermination des critères de choix en regard des besoins
+* Identification des solutions possibles
+* Classification des solutions identifiées en regard des critères, **sur base d'éléments factuels référencés**
+* Présentation du choix et justification de la solution sélectionnée
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ### 6. Aspect Green IT
 * solutions nécessaire sans superflu
