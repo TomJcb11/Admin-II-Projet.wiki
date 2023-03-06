@@ -14,7 +14,9 @@
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
     | --- | ----------- |-------------|----------------|------------|
     | Microsoft Azure | Title |
-    | Paragraph | Text |
+    | Digital Ocean | Text |
+    | Heroku|
+    | Viaduc|
 
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
