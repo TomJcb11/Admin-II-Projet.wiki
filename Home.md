@@ -4,11 +4,11 @@
 ## Analyse du serveur mail
 à compléter
 ## Choix de l'infrastructure cloud
-1. Identification des besoins fonctionnels pour l'hébergement des containers
+### 1. Identification des besoins fonctionnels pour l'hébergement des containers
     * Hébergement distant des services sur le cloud
     * Mise en place des services conteneurisé sur l’hébergement choisi
-2. Identification des besoins techniques découlant de l'étape précédente
-3. Identification des choix architecturaux à poser :
+### 2. Identification des besoins techniques découlant de l'étape précédente
+### 3. Identification des choix architecturaux à poser
     * Discussion des alternatives possibles sur base de plusieurs aspect: 
 
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
@@ -17,7 +17,7 @@
     | Digital Ocean | Text |
     | Heroku|
     | Viaduc|
-    ### viaduc
+viaduc
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
 4. Choix des solutions d'hébergement
