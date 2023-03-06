@@ -11,7 +11,7 @@
 ### 3. Identification des choix architecturaux à poser
 * Discussion des alternatives possibles sur base de plusieurs aspect: 
 
-    | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
+    | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier| Pourquoi |
     | --- | ----------- |-------------|----------------|------------|
     | Microsoft Azure | Title |
     | Digital Ocean | Text |
@@ -20,6 +20,9 @@
 * Les différents candidats
     * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html)
     * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
+    * [Heroku](https://www.heroku.com/)
+    * [Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
+
 
 
 * Justification du choix posé
