@@ -18,8 +18,9 @@
     | Heroku|
     | Viaduc|
 * Les différents candidats
-    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie.
-
+    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
+> En effet, il est estimé que si on baissait les consommations énergétiques des TIC (Technologies de l’Information et de la Communication) de 50 % en adoptant un comportement green IT, alors il y aurait une économie à l’échelle planétaire de 5,5 milliards de dollars.> >  
+ 
     * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
     * [Heroku](https://www.heroku.com/)
     * [Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
