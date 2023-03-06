@@ -10,7 +10,9 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 
 * Saas ou Software as a service: Il s'agit d'un modèle où l'utilisateur accède à l'application depuis internet sans avoir à installer l'application. Le Saas fonctionne grâce à un système d’abonnement pour pouvoir utiliser l'application. Du fait que l'application est sur un serveur distant plutôt que sur la machine de l'utilisateur permet de conserver une version à jour la plupart du temps. P/ex Office [6]
 * Paas ou Plateform as a service: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. > Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.[7]
-* Iaas ou Infrastructure as a service:
+* Iaas ou Infrastructure as a service:il s'agit d'un modèle où un fournisseur de services cloud met à disposition des clients une infrastructure informatique à la demande. Dans un modèle IaaS, les clients louent des ressources informatiques telles que des serveurs, du stockage et des réseaux auprès du fournisseur de services cloud. Les clients peuvent utiliser ces ressources pour héberger des applications, des sites web, des bases de données et d'autres charges de travail.
+
+La différence entre Saas et Iaas est que le Saas fournit une infrastructure finie mais pas modulable tandis que Iaas fournit une infrastructure modulable mais il sera nécessaire d'en gérer tous les aspects
 
 
     | Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT |Aspect Financier | Pourquoi |
