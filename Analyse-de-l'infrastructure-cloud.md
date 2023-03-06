@@ -1,7 +1,4 @@
 # Admin 2 projet 
-
-## Analyse du serveur mail
-à compléter
 ## Choix de l'infrastructure cloud
 ### 1. Identification des besoins fonctionnels pour l'hébergement des containers
 * Hébergement distant des services sur le cloud
