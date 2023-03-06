@@ -18,7 +18,7 @@
     | Heroku|
     | Viaduc|
 * Les différents candidats
-    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur orienté Green-IT
+    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie.
 
     * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
     * [Heroku](https://www.heroku.com/)
