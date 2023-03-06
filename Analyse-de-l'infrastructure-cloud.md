@@ -14,7 +14,7 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 
    La différence entre Saas et Iaas est que le Saas fournit une infrastructure finie mais pas modulable tandis que Iaas fournit une infrastructure modulable mais il sera nécessaire d'en gérer tous les aspects. 
 
-`En résumé, le modèle SaaS est un service de logiciel, tandis que le modèle IaaS est un service d'infrastructure. Dans le modèle SaaS, l'utilisateur final consomme directement l'application fournie, tandis que dans le modèle IaaS, les clients ont un contrôle plus granulaire sur l'infrastructure et doivent gérer les systèmes d'exploitation et les applications eux-mêmes.`
+`En résumé, le modèle SaaS est un service de logiciel, tandis que le modèle IaaS est un service d'infrastructure. Dans le modèle SaaS, l'utilisateur final consomme directement l'application fournie, tandis que dans le modèle IaaS, les clients ont un contrôle plus granulaire sur l'infrastructure et doivent gérer les systèmes d'exploitation et les applications eux-mêmes.`[7]
 
 | Hébergement Cloud |Modèle |Particularité |Aspect Green-IT |Aspect Financier | Pourquoi |
 | --- | ------ |---------|----------------|------------|-----------|
