@@ -10,7 +10,6 @@
 2. Identification des besoins techniques découlant de l'étape précédente
 3. Identification des choix architecturaux à poser :
     * Discussion des alternatives possibles sur base de plusieurs aspect: 
-***
 
 | Syntax | Description |
 | --- | ----------- |
