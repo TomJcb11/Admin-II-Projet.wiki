@@ -9,7 +9,7 @@
 il existe plusieurs architechture de cloud computing que nous allons brièvement décrire ici:
 
 * Saas ou Software as a service: Il s'agit d'un modèle où l'utilisateur accède à l'application depuis internet sans avoir à installer l'application. Le Saas fonctionne grâce à un système d’abonnement pour pouvoir utiliser l'application. Du fait que l'application est sur un serveur distant plutôt que sur la machine de l'utilisateur permet de conserver une version à jour la plupart du temps. P/ex Office [6]
-* Paas ou Plateform as a service: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. `Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.`[7]
+* Paas ou Plateform as a service: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. > Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.[7]
 * Iaas ou Infrastructure as a service:
 
 
