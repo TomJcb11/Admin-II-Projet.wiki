@@ -18,9 +18,7 @@
     | Heroku|
     | Viaduc|
 * Les différents candidats
-    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html)
-
-dxfcghvbjnk,
+    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur orienté Green-IT
 
     * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
     * [Heroku](https://www.heroku.com/)
