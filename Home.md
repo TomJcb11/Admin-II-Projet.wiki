@@ -16,6 +16,9 @@
     * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
     * Présentation du choix et justification de la solution sélectionnée
 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
-
+6. Aspect Green IT
+* solutions nécessaire sans superflu
+* prendre en compte la source d'énergie
+* modèle de développement durable  
 
 ## sources / bibliographie
