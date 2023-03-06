@@ -22,7 +22,7 @@
 
         > En effet, il est estimé que si on baissait les consommations énergétiques des TIC (Technologies de l’Information et de la Communication) de 50 % en adoptant un comportement green IT, alors il y aurait une économie à l’échelle planétaire de 5,5 milliards de dollars.
 
-Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be/.fr/....
+        Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be/.fr/....
  
     * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
     * [Heroku](https://www.heroku.com/)
