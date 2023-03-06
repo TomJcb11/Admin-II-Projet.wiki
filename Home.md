@@ -5,9 +5,16 @@
 à compléter
 ## Choix de l'infrastructure cloud
 1. Identification des besoins fonctionnels pour l'hébergement des containers
+    * Hébergement distant des services sur le cloud
+    * Mise en place des services conteneurisé sur l’hébergement choisi
 2. Identification des besoins techniques découlant de l'étape précédente
 3. Identification des choix architecturaux à poser :
-    * Discussion des alternatives possibles
+    * Discussion des alternatives possibles sur base de plusieurs aspect: 
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
+
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
 4. Choix des solutions d'hébergement
