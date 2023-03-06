@@ -18,9 +18,9 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 
 | Hébergement Cloud |Modèle |Les + |Les -|Aspect Green-IT |Aspect Financier |Pourquoi celui-ci?|
 | - | -- |---|----|------|-------|-------|
-| Microsoft Azure | Paas/ Saas/ Iaas |+ieurs Services, Synergie avec les autres produits Microsoft,sécurité et conformité|+ couteux,+complexe que ses concurrents|-----|----|-----|
-| Digital Ocean | Iaas |Fiable, Économique , Performances élevées dus à des SSD, Possibilité de répartir la charge de travail sur plusieurs serveurs|Support technique limité, Limitation de l'infrastructure, Localisation limitée (pas en europe)|-------|----------| Facile à utiliser, Fournit des outils pour automatiser le déploiement et la gestion d'applications |
-| Heroku| Paas |Config et Maintenance automatique |Un peu plus cher que ses concurents|pas de contrôle sur l’infrastructure sous-jacente|--|facile à utiliser|
+| Microsoft Azure | Paas/ Saas/ Iaas |+ieurs Services, Synergie avec les autres produits Microsoft,sécurité et conformité|+ Couteux,+Complexe que ses concurrents|-----|GitHub Students Pack|Outil de qualité, viable dans le temps,|
+| Digital Ocean | Iaas |Fiable, Économique , Performances élevées dus à des SSD, Possibilité de répartir la charge de travail sur plusieurs serveurs|Support technique limité, Limitation de l'infrastructure, Localisation limitée (pas en europe)|-------|GitHub Students Pack| Facile à utiliser, Fournit des outils pour automatiser le déploiement et la gestion d'applications |
+| Heroku| Paas |Config et Maintenance automatique |Un peu plus cher que ses concurents, Pas de contrôle sur l’infrastructure sous-jacente|--|GitHub Students Pack|Facile à utiliser|
 | Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs, ok pour site web simple et ne nécessitent pas beaucoup de ressources|Pas adapté à des applications plus complexes ou les charges de travail à forte intensité de données.|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
 * Les différents candidats
