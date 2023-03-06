@@ -18,3 +18,4 @@
 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
 
+## sources / bibliographie
