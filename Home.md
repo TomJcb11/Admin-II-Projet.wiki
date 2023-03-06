@@ -4,7 +4,7 @@
 ### 3. Identification des choix architecturaux à poser 
 ### 4. Choix des solutions logicielles
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
-à compléter
+## Bibliographie
 ## Analyse du serveur mail
 à compléter
 ## Choix de l'infrastructure cloud
