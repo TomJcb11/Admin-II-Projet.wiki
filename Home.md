@@ -1,4 +1,5 @@
 # Admin 2 projet 
+## Analyse du serveur Web
 ### 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service
 ### 2. Identification des besoins techniques découlant de l'étape précédente
 ### 3. Identification des choix architecturaux à poser 
