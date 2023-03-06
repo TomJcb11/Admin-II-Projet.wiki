@@ -18,7 +18,7 @@
     | Heroku|
     | Viaduc|
 
-        * Viaduc
+         * Viaduc
 fe
     * Justification du choix posé
     * Traduction du choix d'architecture en schéma réseau
