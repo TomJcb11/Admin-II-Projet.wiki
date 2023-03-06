@@ -11,7 +11,7 @@
 3. Identification des choix architecturaux à poser :
     * Discussion des alternatives possibles sur base de plusieurs aspect: 
 
-| Syntax | Description |
+| Hébergement Cloud |Réputation/Notoriété |Fonctionnement |Aspect Green-IT|Aspect Financier|
 | --- | ----------- |
 | Header | Title |
 | Paragraph | Text |
