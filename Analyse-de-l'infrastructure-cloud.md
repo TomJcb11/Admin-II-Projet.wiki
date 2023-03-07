@@ -5,10 +5,11 @@
 * Mise en place des services conteneurisé sur l’hébergement choisi
 * Serveur dédié ou serveur mutualisé
 * Pare-feu
+* Soit on utilise les services azure pour faire les mails (et on peut utiliser outlook) ou on choisit un cloud et on fait notre service mail nous même.
 ### 2. Identification des besoins techniques découlant de l'étape précédente
 ### 3. Identification des choix architecturaux à poser
 
-il existe plusieurs architechture de cloud computing que nous allons brièvement décrire ici:
+Il existe plusieurs architechtures de cloud computing que nous allons brièvement décrire ici:
 
 * **Saas** ou _**S**oftware **a**s **a** **s**ervice_: Il s'agit d'un modèle où l'utilisateur accède à l'application depuis internet sans avoir à installer l'application. Le Saas fonctionne grâce à un système d’abonnement pour pouvoir utiliser l'application. Du fait que l'application est sur un serveur distant plutôt que sur la machine de l'utilisateur permet de conserver une version à jour la plupart du temps. P/ex Office [6]
 * **Paas** ou _**P**lateform **a**s **a** **s**ervice_: Il s'agit d'un modèle où un fournisseur de service cloud met à disposition une plateforme de développement et d’exécution. > Dans un modèle PaaS, les développeurs peuvent créer et déployer des applications à l'aide des outils fournis par le fournisseur de services. La plateforme fournit un environnement de développement complet, y compris des langages de programmation, des bibliothèques, des outils de déploiement et des services de base de données.[7] P/ex Microsoft Azure
@@ -26,18 +27,13 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 | Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs, ok pour site web simple et ne nécessitent pas beaucoup de ressources|Pas adapté à des applications plus complexes ou les charges de travail à forte intensité de données.|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
 * Les différents candidats
+    * [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE) est une solution très complète (pas moins de 50 services). Tout d'abord car elle synergise bien avec le reste des produits Microsoft entre autre. Il propose le service _Azure Container Instance_ permettant
     * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
 
          `En effet, il est estimé que si on baissait les consommations énergétiques des TIC (Technologies de l’Information et de la Communication) de 50 % en adoptant un comportement green IT, alors il y aurait une économie à l’échelle planétaire de 5,5 milliards de dollars.`[2]
 
         Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
  
-    * [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE)
-    * [Heroku](https://www.heroku.com/)
-    * [Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
-
-
-
 * Justification du choix posé
 * Traduction du choix d'architecture en schéma réseau
 ### 4. Choix des solutions d'hébergement
