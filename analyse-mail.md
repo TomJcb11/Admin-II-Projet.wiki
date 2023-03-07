@@ -16,3 +16,4 @@
 # 3. Identification des choix architecturaux à poser :
 - Choix de la plateforme : Nous devons faire attention au fait que le service accepte les adresses mail hébergé sur un serveur interne à l'entreprise. Nous devons donc en choisir un service qui accepte l'existence d'un client mail. (Outlook fonctionnerait bien si le cloud est fait un Azure, la synergie microsoft...)
 - Type d'infrastructure : L'infrastructure sera [cloud (voir l'analyse) ](https://github.com/TomJcb11/Admin-II-Projet/wiki/Analyse-de-l'infrastructure-cloud).
+- sécurité : La sécurité globale du service sera sous la responsabilité du cloud. Ici dans ce service, nous nous occupons du chiffrement des mail, nous allons nous baser sur le ??hashage?? 
