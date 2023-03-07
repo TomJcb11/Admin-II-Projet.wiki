@@ -31,7 +31,7 @@ il existe plusieurs architechture de cloud computing que nous allons brièvement
 
         Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
  
-    * [Microsoft Azure](https://www.hebergeur.net/ecologie-green-it.html)
+    * [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE)
     * [Heroku](https://www.heroku.com/)
     * [Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
 
