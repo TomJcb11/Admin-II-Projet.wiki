@@ -32,3 +32,5 @@
 # Bilbiographie : 
 - [wikipédia pour Zimbra](https://fr.wikipedia.org/wiki/Zimbra)
 - [comparaison Zimbra et Outlook](https://fr.getapp.be/compare/91380/1711/microsoft-outlook/vs/zimbra-collaboration-suite)
+- [l'aide de chatGPT](https://chat.openai.com/chat)
+- 
