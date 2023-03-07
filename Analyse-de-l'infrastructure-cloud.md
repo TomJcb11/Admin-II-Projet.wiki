@@ -3,6 +3,7 @@
 ### 1. Identification des besoins fonctionnels pour l'hébergement des containers
 * Hébergement distant des services sur le cloud (idéal si serveur proche plus de traffic si serveur au canada plutot que dans le nord de la france) 
 * Mise en place des services conteneurisé sur l’hébergement choisi
+* serveur dédié ou serveur mutualisé
 ### 2. Identification des besoins techniques découlant de l'étape précédente
 ### 3. Identification des choix architecturaux à poser
 
