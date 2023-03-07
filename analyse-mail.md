@@ -1,1 +1,17 @@
-analyse mail
+# 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service : 
+* Gestion des identités utilisateurs : chaque utilisateur doit pouvoir avoir une adresse mail avec un nom d'utilisateur et un mot de passe associé.
+* Stockage des boîtes mails : chaque utilisateur doit avoir une boîte mail pour recevoir et envoyer des mails. Le stockage doit être suffisant pour satisfaire les besoins des utilisateurs.
+* Sécurité des mails : les mails doivent être chiffrés, de l’envoie à la réception. Il faut donc un protocole de sécurité.
+* Accessibilité : les utilisateurs doivent pouvoir accéder à leur boîte mail depuis n'importe quel appareil connecté à Internet, à tout moment.
+* Sauvegarde et restauration : les mails doivent être sauvegardés régulièrement pour éviter les pertes de données, et une procédure de restauration doit être mise en place en cas de besoin.
+
+# 2. Identification des besoins techniques découlant de l'étape précédente : 
+- Serveurs de messagerie : il faut déployer des serveurs de messagerie pour gérer l'envoi et la réception des mails. Un service pour l’envoie et un autre pour la récupartion, le premier SMTP et le second POP3/IMAP. Ces serveurs doivent être configurés pour répondre aux besoins en matière de stockage, de sécurité et d'accessibilité.
+- Stockage : il faut prévoir suffisamment d'espace de stockage pour les boîtes mails des utilisateurs, ainsi qu'un système de sauvegarde et de restauration pour éviter les pertes de données.
+- Sécurité : il faut mettre en place des protocoles de sécurité  ainsi qu'un système de chiffrement pour les mails en transit et au repos.
+- Authentification : il faut mettre en place un système d'authentification pour permettre aux utilisateurs de se connecter à leur boîte mail en toute sécurité.
+- Accessibilité : il faut prévoir une interface web pour permettre aux utilisateurs d'accéder à leur boîte mail depuis n'importe quel appareil connecté à Internet.
+- Gestion des identités : il faut mettre en place un système de gestion des identités pour créer et gérer les comptes utilisateurs.
+
+# 3. Identification des choix architecturaux à poser :
+à continuer...
