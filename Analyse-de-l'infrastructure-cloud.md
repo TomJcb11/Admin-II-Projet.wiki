@@ -43,12 +43,16 @@ Deplus il est compris dans le GitHub student developement pack (dans le cadre de
     2. **Azure** offre **plus de services** que son concurent deplus il propose de une **facturation** sur base de ce que l'on consomme plutôt qu'un prix fixe mensuel/annuel.
 
     3. Du point de vue **sécurité**  et **support-clientèle** Viaduc est également plus limité. Pour ces différentes raisons nous pensons que le service d'hébergment cloud d'azure est plus intéressant 
+
+    4.  Bonus pour Azure:
+L'hébergeur Azure propose le choix d'un hébergement dédié (seul sur le serveur) ou mutualisé (partager un serveur tou en étant isolé des autres)
+
 * Traduction du choix d'architecture en schéma réseau
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ### 6. Aspect Green IT
-* solutions nécessaire sans superflu
-* prendre en compte la source d'énergie
-* modèle de développement durable  
+* solutions nécessaire sans superflu (bon point pour azure car on ne paye que ce qu'on consomme)
+* prendre en compte la source d'énergie (serveur proche si possible)
+* modèle de développement durable  (serveur mutualisé peut être une bonne idée)
 
 ## Sources / Bibliographie
 1.  [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud)
