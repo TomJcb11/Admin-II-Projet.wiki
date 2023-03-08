@@ -14,8 +14,6 @@ Le client demande les fonctionnalités dans le cahier de charges:
 * Apache : Le plus populaire, a été crée par la fondation Apache en 1995, il propose un serveur HTTP classique
 * NGINX : Le plus performant, écrit par Igor Sysoev en 2004 , il propose un serveur Web en plus d'un reverse proxy
 * IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51
-<html>
-<body>
 <!--StartFragment-->
 
 Solution | Open Source | Système(s) d'exploitation | Flexibilité | Prix | Performance | Documentation
@@ -25,8 +23,7 @@ NGINX | Oui | Unix et Windows | ****Modulaire depuis NGINX version 1.11.5 | Grat
 Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁸ | ***Lent et pas optimisé | Insuffisante
 
 <!--EndFragment-->
-</body>
-</html>
+
 ### 4. Choix des solutions logicielles
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie
