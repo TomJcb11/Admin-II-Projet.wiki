@@ -37,6 +37,7 @@ Deplus il est compris dans le GitHub student developement pack (dans le cadre de
         Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
  
 * Justification du choix posé
+  Ces deux candidats sont prometteurs car ils ont tous deux des apsects positifs comme le coté très Green-IT de Viaduc et le coté très 
 * Traduction du choix d'architecture en schéma réseau
 ### 4. Choix des solutions d'hébergement
 * Détermination des critères de choix en regard des besoins
