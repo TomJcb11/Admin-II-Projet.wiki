@@ -23,7 +23,10 @@ NGINX | Oui | Unix et Windows | ****Modulaire depuis NGINX version 1.11.5 | Grat
 Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁸ | ***Lent et pas optimisé | Insuffisante
 
 <!--EndFragment-->
-
+*[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)
+**[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)
+***[Benchmark ( Microsoft IIS )](https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/)
+****Modulaire : Qui est fondé sur l'emploi du module. (Exemple : Architecture modulaire)
 ### 4. Choix des solutions logicielles
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie
