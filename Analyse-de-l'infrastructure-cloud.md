@@ -30,11 +30,11 @@ Il existe plusieurs architechtures de cloud computing que nous allons brièvemen
     1.  [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE) est une solution très complète (pas moins de 50 services). Tout d'abord car elle synergise bien avec le reste des produits Microsoft entre autre. Il propose au moins deux services intéressant à savoir **ACI**  pour _Azure Container Instances_ et **AKS** pour _Azure Kubernetes Service_.
 Le premier étant un service de container sans serveur, il est intéressant pour une utilisation rapide et ponctuelle et sera plus destiné à un usage simple. Pour une charge de travail plus complexe le second (AKS) est plus intéressant, plus modulable et robuste semble plus adapté à notre utilisation.
 Deplus il est compris dans le GitHub student developement pack (dans le cadre de ce projet c'est un avantage significatif).
-    2.  [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
+    2.  [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
 
          `En effet, il est estimé que si on baissait les consommations énergétiques des TIC (Technologies de l’Information et de la Communication) de 50 % en adoptant un comportement green IT, alors il y aurait une économie à l’échelle planétaire de 5,5 milliards de dollars.`[2]
 
-        Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
+        
  
 * Justification du choix posé
 
@@ -44,15 +44,17 @@ Deplus il est compris dans le GitHub student developement pack (dans le cadre de
 
     3. Du point de vue **sécurité**  et **support-clientèle** Viaduc est également plus limité. Pour ces différentes raisons nous pensons que le service d'hébergment cloud d'azure est plus intéressant 
 
-    4.  Bonus pour Azure:
-L'hébergeur Azure propose le choix d'un hébergement dédié (seul sur le serveur) ou mutualisé (partager un serveur tou en étant isolé des autres)
-
 * Traduction du choix d'architecture en schéma réseau
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ### 6. Aspect Green IT
 * solutions nécessaire sans superflu (bon point pour azure car on ne paye que ce qu'on consomme)
-* prendre en compte la source d'énergie (serveur proche si possible)
-* modèle de développement durable  (serveur mutualisé peut être une bonne idée)
+* prendre en compte la source d'énergie (Serveur proche ? )
+
+* Modèle de développement durable  (Serveur mutualisé ? )
+L'hébergeur Azure propose le choix d'un hébergement dédié (seul sur le serveur) ou mutualisé (partager un serveur tou en étant isolé des autres).
+Un hébergement dédié vous est exclusivement réservé et vous êtes donc parfaitement libre pour tous les choix significatifs (OS, Pare-Feu, Antivirus,....) tandis qu'un serveur mutualisé ne propose pas ces options par contre il est intéressant financièrement (généralement moins cher que l'autre version) et écologiquement (il vaut mieux regrouper sur une seule machine différentes applications plutôt que de consommer une faible puissance sur chaque machine).
+L'objectif ici étant de réfléchir si possible à une solution un peu plus verte nous privilégieront un serveur mutualisé.
+
 
 ## Sources / Bibliographie
 1.  [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud)
