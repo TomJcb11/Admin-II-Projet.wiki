@@ -32,5 +32,9 @@ Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Wind
 ****Modulaire : Qui est fondé sur l'emploi du module. (Exemple : Architecture modulaire)
 
 ### 4. Choix des solutions logicielles
+ Serveur Apache HTTPS
+Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant**, Apache propose un module PHP très simple à implémenter, dont nous aurons besoin .
+Apache est aussi favoris de part sa simplicité de configuration, par rapport à NGINX. Il est beaucoup plus facile à installer et à configurer que ce dernier.
+NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, des solutions existent aussi du coté de chez Apache⁶.
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie
