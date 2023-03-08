@@ -47,10 +47,15 @@ Deplus il est compris dans le GitHub student developement pack (dans le cadre de
 * Traduction du choix d'architecture en schéma réseau
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ### 6. Aspect Green IT
-* solutions nécessaire sans superflu (bon point pour azure car on ne paye que ce qu'on consomme)
-* prendre en compte la source d'énergie (Serveur proche ? )
+* Solutions nécessaire sans superflu (bon point pour azure car on ne paye que ce qu'on consomme)
+
+L'idée de ne payer que pour l'équivalent de notre consommation (facuration proposée par Microsoft Azure) est une démarche intéressante
+* Prendre en compte la source d'énergie (Serveur proche ? )
+
+Microsoft Azure possède plusieurs site de serveurs implanté en Europe (France/Pays-Bas/Irlande/Hongrie/...) donc en choisissant un serveur géographiquement proche de chez nous, on participe à réduire le traffic et la consommation énergétique.
 
 * Modèle de développement durable  (Serveur mutualisé ? )
+
 L'hébergeur Azure propose le choix d'un hébergement dédié (seul sur le serveur) ou mutualisé (partager un serveur tou en étant isolé des autres).
 Un hébergement dédié vous est exclusivement réservé et vous êtes donc parfaitement libre pour tous les choix significatifs (OS, Pare-Feu, Antivirus,....) tandis qu'un serveur mutualisé ne propose pas ces options par contre il est intéressant financièrement (généralement moins cher que l'autre version) et écologiquement (il vaut mieux regrouper sur une seule machine différentes applications plutôt que de consommer une faible puissance sur chaque machine).
 L'objectif ici étant de réfléchir si possible à une solution un peu plus verte nous privilégieront un serveur mutualisé.
