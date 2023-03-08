@@ -40,10 +40,10 @@ NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, 
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 #### Pour installer la solution, voici les étapes qu'il faudra suivre :
 
-Vérifier la compatibilité du serveur avec les prérequis d'Apache
-Installer Apache sur la machine
-Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
-Mettre en place HTTPS
-Déployer la configuration dans un container Docker sur la machine
-Configurer le backend en PHP pour la communication avec la DB
+* Vérifier la compatibilité du serveur avec les prérequis d'Apache
+* Installer Apache sur la machine
+* Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
+* Mettre en place HTTPS
+* Déployer la configuration dans un container Docker sur la machine
+* Configurer le backend en PHP pour la communication avec la DB
 ## Bibliographie
