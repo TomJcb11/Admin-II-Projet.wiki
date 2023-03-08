@@ -18,7 +18,7 @@ Il existe plusieurs architechtures de cloud computing que nous allons brièvemen
    La différence entre Saas et Iaas est que le Saas fournit une infrastructure finie mais pas modulable tandis que Iaas fournit une infrastructure modulable mais il sera nécessaire d'en gérer tous les aspects. 
 
 `En résumé, le modèle SaaS est un service de logiciel, tandis que le modèle IaaS est un service d'infrastructure. Dans le modèle SaaS, l'utilisateur final consomme directement l'application fournie, tandis que dans le modèle IaaS, les clients ont un contrôle plus granulaire sur l'infrastructure et doivent gérer les systèmes d'exploitation et les applications eux-mêmes.`[7]
-
+### 4. Choix des solutions d'hébergement
 | Hébergement Cloud |Modèle |Les + |Les -|Aspect Green-IT |Aspect Financier |Pourquoi celui-ci?|
 | - | -- |---|----|------|-------|-------|
 | Microsoft Azure | Paas/ Saas/ Iaas |+ieurs Services, Synergie avec les autres produits Microsoft,sécurité et conformité|+Couteux, +Complexe que ses concurrents|-----|GitHub Students Pack|Outil de qualité, viable dans le temps,|
@@ -26,24 +26,24 @@ Il existe plusieurs architechtures de cloud computing que nous allons brièvemen
 | Heroku| Paas |Config et Maintenance automatique |Un peu plus cher que ses concurents, Pas de contrôle sur l’infrastructure sous-jacente|--|GitHub Students Pack|Facile à utiliser|
 | Viaduc|Saas/Paas|Économie sur le refroidissement des serveurs, ok pour site web simple et ne nécessitent pas beaucoup de ressources|Pas adapté à des applications plus complexes ou les charges de travail à forte intensité de données.|Très orienté Green-IT|20€ /an|Réduire l’empreinte écologique et Réduire ses coûts
 
-* Les différents candidats
-    * [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE) est une solution très complète (pas moins de 50 services). Tout d'abord car elle synergise bien avec le reste des produits Microsoft entre autre. Il propose au moins deux services intéressant à savoir **ACI**  pour _Azure Container Instances_ et **AKS** pour _Azure Kubernetes Service_.
+* Les différents candidats retenus
+    1.  [Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE) est une solution très complète (pas moins de 50 services). Tout d'abord car elle synergise bien avec le reste des produits Microsoft entre autre. Il propose au moins deux services intéressant à savoir **ACI**  pour _Azure Container Instances_ et **AKS** pour _Azure Kubernetes Service_.
 Le premier étant un service de container sans serveur, il est intéressant pour une utilisation rapide et ponctuelle et sera plus destiné à un usage simple. Pour une charge de travail plus complexe le second (AKS) est plus intéressant, plus modulable et robuste semble plus adapté à notre utilisation.
 Deplus il est compris dans le GitHub student developement pack (dans le cadre de ce projet c'est un avantage significatif).
-    * [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
+    2.  [Viaduc](https://www.hebergeur.net/ecologie-green-it.html) est un hébergeur dit orienté Green-IT, c'est à dire qu'il oeuvre pour réduire  son empreinte écologique. Pour ce faire Viaduc met en oeuvre quelques méthodes comme l'usage de watercooling entre autre pour refroidir ses serveurs plutôt que d'utiliser une climatisation qui consommerait beaucoup d'énergie. Il propose aussi à ses clients de faires des économies.
 
          `En effet, il est estimé que si on baissait les consommations énergétiques des TIC (Technologies de l’Information et de la Communication) de 50 % en adoptant un comportement green IT, alors il y aurait une économie à l’échelle planétaire de 5,5 milliards de dollars.`[2]
 
         Point de vue Qualité / Prix, environ 20€ par an pour un nom de domaine woodytoys.be /.fr /....
  
 * Justification du choix posé
-  Ces deux candidats sont prometteurs car ils ont tous deux des apsects positifs comme le coté très Green-IT de Viaduc et le coté très 
+
+    1. Ces deux candidats sont prometteurs car ils ont tous deux des apsects positifs comme le coté très **Green-IT de Viaduc** et le coté très **performant et évolutif d'Azure**. 
+
+    2. **Azure** offre **plus de services** que son concurent deplus il propose de une **facturation** sur base de ce que l'on consomme plutôt qu'un prix fixe mensuel/annuel.
+
+    3. Du point de vue **sécurité**  et **support-clientèle** Viaduc est également plus limité. Pour ces différentes raisons nous pensons que le service d'hébergment cloud d'azure est plus intéressant 
 * Traduction du choix d'architecture en schéma réseau
-### 4. Choix des solutions d'hébergement
-* Détermination des critères de choix en regard des besoins
-* Identification des solutions possibles
-* Classification des solutions identifiées en regard des critères, **sur base d'éléments factuels référencés**
-* Présentation du choix et justification de la solution sélectionnée
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ### 6. Aspect Green IT
 * solutions nécessaire sans superflu
