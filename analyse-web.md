@@ -47,3 +47,4 @@ NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, 
 * Déployer la configuration dans un container Docker sur la machine
 * Configurer le backend en PHP pour la communication avec la DB
 ## Bibliographie
+(https://chat.openai.com/chat)
