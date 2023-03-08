@@ -1,12 +1,12 @@
 # Admin 2 projet 
 ## Choix de l'infrastructure cloud
 ### 1. Identification des besoins fonctionnels pour l'hébergement des containers
-* Hébergement distant des services sur le cloud (idéal si serveur proche plus de traffic si serveur au canada plutot que dans le nord de la france) 
+* Hébergement distant des services sur le cloud . 
 * Mise en place des services conteneurisé sur l’hébergement choisi
-* Serveur dédié ou serveur mutualisé
-* Pare-feu
-* Soit on utilise les services azure pour faire les mails (et on peut utiliser outlook) ou on choisit un cloud et on fait notre service mail nous même.
+* Nous allons mettre en place un Pare-feu afin de protéger Notre site
 ### 2. Identification des besoins techniques découlant de l'étape précédente
+* Un hébergeur cloud
+* Un Pare-Feu suffisament efficace
 ### 3. Identification des choix architecturaux à poser
 
 Il existe plusieurs architechtures de cloud computing que nous allons brièvement décrire ici:
