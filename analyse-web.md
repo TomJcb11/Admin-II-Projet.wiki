@@ -1,6 +1,6 @@
 ## Analyse du serveur Web
 ### 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service
-*L’objectif est de tester l’accès à la DB et les contrôles d’accès aux sites web.
+* L’objectif est de tester l’accès à la DB et les contrôles d’accès aux sites web.
 ### 2. Identification des besoins techniques découlant de l'étape précédente
 Le client demande les fonctionnalités dans le cahier de charges:
 * 3 sites hébergés sur un serveur Web
