@@ -48,3 +48,7 @@ NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, 
 * Configurer le backend en PHP pour la communication avec la DB
 ## Bibliographie
 * [ChatGPT](https://chat.openai.com/chat)
+* [Serveur Web] (https://fr.wikipedia.org/wiki/Serveur_web)
+* [Apache] (https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+* [NGINX] (https://fr.wikipedia.org/wiki/NGINX)
+* [Microsoft IIS] (https://fr.wikipedia.org/wiki/Internet_Information_Services)
