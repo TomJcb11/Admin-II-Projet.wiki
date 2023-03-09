@@ -52,3 +52,4 @@ NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, 
 * [Apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 * [NGINX](https://fr.wikipedia.org/wiki/NGINX)
 * [Microsoft IIS](https://fr.wikipedia.org/wiki/Internet_Information_Services)
+* [Apache Security tips](https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html)
