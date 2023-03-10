@@ -19,14 +19,20 @@
 - sécurité : La sécurité globale du service sera sous la responsabilité du cloud. Ici dans ce service, nous nous occupons du chiffrement des mail, nous allons nous baser sur le ??hashage?? 
 
 ### Les différents candidats : 
-- Microsoft Exchange : 
-Microsoft Exchance permet les serveurs mail distant. Le protocole principal est Microsoft Exchange ActiveSync, qui permet aux appareils mobiles de synchroniser les mails. Exchange permet également de mettre en place des protocoles tel que IMAP et POP3 pour accorder l'accès aux clients de messageries. Exchange est compris dans tout les packs de Office 365, du plus petit (5.10€/mois) au plus grand (18.60€/mois) avec Azure compris dedans.
+- **Microsoft Exchange :**
+Microsoft Exchange permet les serveurs mail distant. Le protocole principal est Microsoft Exchange ActiveSync, qui permet aux appareils mobiles de synchroniser les mails. Exchange permet également de mettre en place des protocoles tel que IMAP et POP3 pour accorder l'accès aux clients de messageries. Exchange est compris dans tout les packs de Office 365, du plus petit (5.10€/mois) au plus grand (18.60€/mois) avec Azure compris dedans. Microsoft est une solution qui se base sur le cloud. Microsoft Exchange est recommandé pour toutes les entreprises, petite, moyenne ou grandes
 
-- Microsoft Outlook : 
-- Yahoo Mail : 
-- Zimbra : 
-- ProtonMail : 
-- Gmail : 
+- **Microsoft Outlook :**
+Microsoft Outlook est un serveur client lié fortement à Exchange car microsoft le recommande de base. Tout comme Microsoft Exchange, Oultook est recommandé pour les entreprises peu importe la taille. Cette application est propriétaire.
+
+- **Yahoo Mail :** 
+
+- **Zimbra : **
+
+- **ProtonMail :**
+
+- **Gmail :**
+
 
 
 
