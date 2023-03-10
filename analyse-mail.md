@@ -23,23 +23,21 @@
 Microsoft Exchange permet les serveurs mail distant. Le protocole principal est Microsoft Exchange ActiveSync, qui permet aux appareils mobiles de synchroniser les mails. Exchange permet également de mettre en place des protocoles tel que IMAP et POP3 pour accorder l'accès aux clients de messageries. Exchange est compris dans tout les packs de Office 365, du plus petit (5.10€/mois) au plus grand (18.60€/mois) avec Azure compris dedans. Microsoft est une solution qui se base sur le cloud. Microsoft Exchange est recommandé pour toutes les entreprises, petite, moyenne ou grandes
 
 - **Microsoft Outlook :**
-Microsoft Outlook est un serveur client lié fortement à Exchange car microsoft le recommande de base. Tout comme Microsoft Exchange, Oultook est recommandé pour les entreprises peu importe la taille. Cette application est propriétaire.
-
-- **Yahoo Mail :** 
+Microsoft Outlook est un serveur client lié fortement à Exchange car microsoft le recommande de base. Tout comme Microsoft Exchange, Oultook est recommandé pour les entreprises peu importe la taille.
 
 - **Zimbra : **
+Zimbra est une solution open-source (donc gratuit). C'est une solution de serveur mail qui est permet plusieurs client mail tel que  Microsoft Outlook, Mozilla Thunderbird ou Apple Mail. Zimbra utilise les protocoles tel que SMTP, POP3 et IMAP ainsi que les protocoles de synchronisation ActiveSync et CalDAV/CardDAV.
 
 - **ProtonMail :**
-
+ProtonMail est une solution créé en Suisse par des scientifique du CERN et du MIT. Ce service est basé sur le chiffrement de bout en bout, c'est à dire que les messages sont chiffré depuis l'expéditeur jusqu'au destinataire
 - **Gmail :**
-
-
 
 
 
 # Bilbiographie : 
 - [wikipédia pour Zimbra](https://fr.wikipedia.org/wiki/Zimbra)
-- [comparatif de technologie](https://fr.getapp.be/)
-- [comparaison Zimbra et Outlook](https://fr.getapp.be/compare/91380/1711/microsoft-outlook/vs/zimbra-collaboration-suite)
+- [comparateur de technologie](https://fr.getapp.be/)
 - [l'aide de chatGPT](https://chat.openai.com/chat)
 - [Vidéo explicatif de Exchange](https://www.youtube.com/watch?v=t4iWkly1VmU)
+- [vidéo explicatif de Zimbra](https://www.youtube.com/watch?v=fyE9g7TTVDg)
+
