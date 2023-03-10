@@ -20,6 +20,8 @@
 
 ### Les différents candidats : 
 - Microsoft Exchange : 
+Microsoft Exchance permet les serveurs mail distant. Le protocole principal est Microsoft Exchange ActiveSync, qui permet aux appareils mobiles de synchroniser les mails. Exchange permet également de mettre en place des protocoles tel que IMAP et POP3 pour accorder l'accès aux clients de messageries. Exchange est compris dans tout les packs de Office 365, du plus petit (5.10€/mois) au plus grand (18.60€/mois) avec Azure compris dedans.
+
 - Microsoft Outlook : 
 - Yahoo Mail : 
 - Zimbra : 
@@ -31,6 +33,7 @@
 
 # Bilbiographie : 
 - [wikipédia pour Zimbra](https://fr.wikipedia.org/wiki/Zimbra)
+- [comparatif de technologie](https://fr.getapp.be/)
 - [comparaison Zimbra et Outlook](https://fr.getapp.be/compare/91380/1711/microsoft-outlook/vs/zimbra-collaboration-suite)
 - [l'aide de chatGPT](https://chat.openai.com/chat)
-- 
+- [Vidéo explicatif de Exchange](https://www.youtube.com/watch?v=t4iWkly1VmU)
