@@ -29,12 +29,16 @@
 | Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
 
 # 4. Choix des solutions logicielles : 
-Suite à l'analyse du tableau ci-dessus, 
+Suite à l'analyse du tableau ci-dessus, les deux grands choix qui s'offrent à nous sont Thunderbird et Outlook. 
+
+Outlook n'est pas gratuit mais avec l'Ephec nous disposons d'un compte office 365, avec dedans une licence pour l'utilisation de Outlook. Donc l'aspect payant n'est plus un problème. Sans cette avantage de prix, Thunderbird aurait été le meilleur choix, mais nous allons partir sur le client mail Outlook. 
+Ce client est de loin le plus avantageux, il est fiable et 
 
 
 
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
-En conclusion, 
+
+En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook afin de pouvoir synchroniser nos mails sur tous les appareils utilisateur.
 
 # Bilbiographie : 
 - [comparateur de technologie](https://fr.getapp.be/)
