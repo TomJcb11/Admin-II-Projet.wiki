@@ -20,7 +20,7 @@
 
 ### Les différents candidats : 
 | client | open source ? | les avantages | les inconvénients | prix | Performances |
-|------|-------------------|--------|---------|-----------|
+------|-------------------|--------|---------|-----------|
 Outlook | Non | Support pour de nombreux protocoles, il s'intègre parfaitement avec d'autre outils de chez microsoft. | La licence est payante et ça peut être vite cher pour les petites entreprise. | Payant | Très rapide et fiable. |
 
 
