@@ -36,7 +36,7 @@ Ce client est de loin le plus avantageux, il est fiable et
 
 
 
-# 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
+# 5. Solution finale :
 
 En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook afin de pouvoir synchroniser nos mails sur tous les appareils utilisateur.
 
