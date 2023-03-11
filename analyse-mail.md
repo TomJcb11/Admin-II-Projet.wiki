@@ -33,7 +33,8 @@ Suite à l'analyse du tableau ci-dessus,
 
 
 
-
+# 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
+En conclusion, 
 
 # Bilbiographie : 
 - [comparateur de technologie](https://fr.getapp.be/)
