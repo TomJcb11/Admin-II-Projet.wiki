@@ -21,7 +21,7 @@
 ### Les différents candidats : 
 **_Recherche d'un client mail._**
 | Client |Les avantages |Les inconvénients |Prix |Performances | Protocoles pris en charge. |
-| - | -- |---|----|------|
+| - | -- |---|----|------|-------|
 | Outlook | Support pour de nombreux protocoles, il s'intègre parfaitement avec d'autre outils de chez microsoft. | La licence est payante et ça peut être vite cher pour les petites entreprise. | Payant (7€/mois) | Moyenne mais fiable.| IMAP, POP, SMTP |
 | Gmail | Grande capacité de stockage, il s'intègre avec le outils Google, gratuit de base. | Les limites de la gratuité sont vite arrivé. | Freemium. | Élevées. | IMAP, POP, SMTP |
 | Mozilla Thunderbird | Open source et personnalisable. | La performance peut vite chuter avec la quantité de mail. | Gratuit. | Moyenne. | IMAP, POP, SMTP |
