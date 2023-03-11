@@ -19,9 +19,18 @@
 - sécurité : La sécurité globale du service sera sous la responsabilité du cloud. Ici dans ce service, nous nous occupons du chiffrement des mail, nous allons nous baser sur le ??hashage?? 
 
 ### Les différents candidats : 
-| Client |Les avantages |Les inconvénients |Prix |Performances |
+**_Recherche d'un client mail._**
+| Client |Les avantages |Les inconvénients |Prix |Performances | Protocoles pris en charge. |
 | - | -- |---|----|------|
-| Outlook | Support pour de nombreux protocoles, il s'intègre parfaitement avec d'autre outils de chez microsoft. | La licence est payante et ça peut être vite cher pour les petites entreprise. | Payant (7€/mois) | Très rapide et fiable.
+| Outlook | Support pour de nombreux protocoles, il s'intègre parfaitement avec d'autre outils de chez microsoft. | La licence est payante et ça peut être vite cher pour les petites entreprise. | Payant (7€/mois) | Moyenne mais fiable.| IMAP, POP, SMTP |
+| Gmail | Grande capacité de stockage, il s'intègre avec le outils Google, gratuit de base. | Les limites de la gratuité sont vite arrivé. | Freemium. | Élevées. | IMAP, POP, SMTP |
+| Mozilla Thunderbird | Open source et personnalisable. | La performance peut vite chuter avec la quantité de mail. | Gratuit. | Moyenne. | IMAP, POP, SMTP |
+| Mailbird | Les intégrations sont faciles et nombreuses. | N'est pas basé sur le cloud et très limité dans la gratuité. | Freemium et Premium 3€/mois. | Moyenne.| IMAP, POP, SMTP |
+| Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
+
+# 4. Choix des solutions logicielles : 
+Suite à l'analyse du tableau ci-dessus, 
+
 
 
 
@@ -29,4 +38,10 @@
 # Bilbiographie : 
 - [comparateur de technologie](https://fr.getapp.be/)
 - [l'aide de chatGPT](https://chat.openai.com/chat)
-
+- [Outlook](https://fr.getapp.be/search/?q=outlook)
+- [Microsoft](https://www.microsoft.com/fr-be/microsoft-365/p/outlook/CFQ7TTC0HLKQ?activetab=pivot:vued%E2%80%99ensembletab&ef_id=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&OCID=AIDcmm409lj8ne_SEM_Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&lnkd=Google_O365SMB_Brand&gclid=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB)
+- [Gmail](https://fr.getapp.be/software/91602/gmail)
+- [Wiki Gmail](https://fr.wikipedia.org/wiki/Gmail)
+- [Thunderbird](https://www.thunderbird.net/fr/features/)
+- [Thunderbird VS Outlook](https://www.outlooktransfer.com/fr/thunderbird-vs-outlook-complete-comparison/)
+- [Wiki Appel Mail](https://fr.wikipedia.org/wiki/Mail_(Apple))
