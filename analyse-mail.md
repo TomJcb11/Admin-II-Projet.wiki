@@ -28,6 +28,17 @@
 | Mailbird | Les intégrations sont faciles et nombreuses. | N'est pas basé sur le cloud et très limité dans la gratuité. | Freemium et Premium 3€/mois. | Moyenne.| IMAP, POP, SMTP |
 | Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
 
+**_Recherche d'une solution_** : 
+| Solution | Protocoles | Avantages | Inconvénients | Prix|
+|-|--|---|----|-----|
+|Postfix | SMTP, LMTP | Beaucoup utilisé, très bonne sécurité, beaucoup de documentation. | Utilise qu'un seul protocole (SMTP).| Open-source. |
+|Sendmail | SMTP | Compatible avec beaucoup d'OS, stable et facie à configurer. | Vieux et faible en sécurité. | Open-source. |
+|Docevot | POP3, IMAP | Haute performance et très sécurisé. | Configuration complexe et peu de documentation. | Open-source.|
+|Exim | SMTP | Compatible avec beaucoup d'OS et facile à configurer. | Moins performant. | Open-source.|
+
+#Comment allons nous stocker les mails ? fichier ? DB ?
+#Comment gérer les utilisateurs ?
+
 # 4. Choix des solutions logicielles : 
 Suite à l'analyse du tableau ci-dessus, les deux grands choix qui s'offrent à nous sont Thunderbird et Outlook. 
 
@@ -39,6 +50,9 @@ Ce client est de loin le plus avantageux, il est fiable et
 # 5. Solution finale :
 
 En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook afin de pouvoir synchroniser nos mails sur tous les appareils utilisateur.
+
+
+
 
 # Bilbiographie : 
 - [comparateur de technologie](https://fr.getapp.be/)
