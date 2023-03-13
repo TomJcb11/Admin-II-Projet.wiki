@@ -19,7 +19,7 @@
 - sécurité : La sécurité globale du service sera sous la responsabilité du cloud. Ici dans ce service, nous nous occupons du chiffrement des mail, nous allons nous baser sur le ??hashage?? 
 
 ### Les différents candidats : 
-**_Recherche d'un client mail._**
+**_Recherche d'un client mail :_**
 | Client |Les avantages |Les inconvénients |Prix |Performances | Protocoles pris en charge. |
 | - | -- |---|----|------|-------|
 | Outlook | Support pour de nombreux protocoles, il s'intègre parfaitement avec d'autre outils de chez microsoft. | La licence est payante et ça peut être vite cher pour les petites entreprise. | Payant (7€/mois) | Moyenne mais fiable.| IMAP, POP, SMTP |
@@ -28,7 +28,7 @@
 | Mailbird | Les intégrations sont faciles et nombreuses. | N'est pas basé sur le cloud et très limité dans la gratuité. | Freemium et Premium 3€/mois. | Moyenne.| IMAP, POP, SMTP |
 | Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
 
-**_Recherche d'une solution_** : 
+**_Recherche d'un service** : 
 | Solution | Protocoles | Avantages | Inconvénients | Prix|
 |-|--|---|----|-----|
 |Postfix | SMTP, LMTP | Beaucoup utilisé, très bonne sécurité, beaucoup de documentation. | Utilise qu'un seul protocole (SMTP).| Open-source. |
