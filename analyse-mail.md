@@ -40,17 +40,15 @@
 #Comment gérer les utilisateurs ?
 
 # 4. Choix des solutions logicielles : 
-Suite à l'analyse du tableau ci-dessus, les deux grands choix qui s'offrent à nous sont Thunderbird et Outlook. 
-
-Outlook n'est pas gratuit mais avec l'Ephec nous disposons d'un compte office 365, avec dedans une licence pour l'utilisation de Outlook. Donc l'aspect payant n'est plus un problème. Sans cette avantage de prix, Thunderbird aurait été le meilleur choix, mais nous allons partir sur le client mail Outlook. 
-Ce client est de loin le plus avantageux, il est fiable et 
-
+J'ai choisi de travailler avec Postfix et Dovecot pour les services mail.
+- Postfix est la solution la plus logique à intégrer selon sa popularité et sa bonne sécurité. Ce sera notre MTA.
+- Dovecot sera notre solution MDA parfaite qui viendra complémenter parfaitement Posfix ! 
+- Outlook sera notre client mail, simple gratuit et complet, il servira aux employés d'arriver à gérer leurs boîtes mail. 
 
 
 # 5. Solution finale :
 
-En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook afin de pouvoir synchroniser nos mails sur tous les appareils utilisateur.
-
+En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook comme client mail ainsi que Postfix et Dovecot comme service mail.
 
 
 
@@ -64,3 +62,5 @@ En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur
 - [Thunderbird](https://www.thunderbird.net/fr/features/)
 - [Thunderbird VS Outlook](https://www.outlooktransfer.com/fr/thunderbird-vs-outlook-complete-comparison/)
 - [Wiki Appel Mail](https://fr.wikipedia.org/wiki/Mail_(Apple))
+- [Postfix](https://fr.wikipedia.org/wiki/Postfix)
+- [Dovecot](https://fr.wikipedia.org/wiki/Dovecot)
