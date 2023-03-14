@@ -6,7 +6,7 @@
 * Sauvegarde et restauration : les mails doivent être sauvegardés régulièrement pour éviter les pertes de données, et une procédure de restauration doit être mise en place en cas de besoin.
 
 # 2. Identification des besoins techniques découlant de l'étape précédente : 
-- Serveurs de messagerie : il faut déployer des serveurs de messagerie pour gérer l'envoi et la réception des mails. Un service pour l’envoie et un autre pour la récupartion, le premier SMTP et le second POP3/IMAP. Ces serveurs doivent être configurés pour répondre aux besoins en matière de stockage, de sécurité et d'accessibilité.
+- Serveurs de messagerie : il faut déployer des serveurs de messagerie pour gérer l'envoi et la réception des mails. Un service pour l’envois et un autre pour la récupartion, le premier SMTP et le second POP3/IMAP. Ces serveurs doivent être configurés pour répondre aux besoins en matière de stockage, de sécurité et d'accessibilité.
 - Stockage : il faut prévoir suffisamment d'espace de stockage pour les boîtes mails des utilisateurs, ainsi qu'un système de sauvegarde et de restauration pour éviter les pertes de données.
 - Sécurité : il faut mettre en place des protocoles de sécurité  ainsi qu'un système de chiffrement pour les mails en transit et au repos.
 - Authentification : il faut mettre en place un système d'authentification pour permettre aux utilisateurs de se connecter à leur boîte mail en toute sécurité.
@@ -14,7 +14,7 @@
 - Gestion des identités : il faut mettre en place un système de gestion des identités pour créer et gérer les comptes utilisateurs.
 
 # 3. Identification des choix architecturaux à poser :
-- Choix de la plateforme : Nous devons faire attention au fait que le service accepte les adresses mail hébergé sur un serveur interne à l'entreprise. Nous devons donc en choisir un service qui accepte l'existence d'un client mail. (Outlook fonctionnerait bien si le cloud est fait un Azure, la synergie microsoft...)
+- Choix de la plateforme : Nous devons faire attention au fait que le service accepte les adresses mail hébergé sur un serveur interne à l'entreprise. Nous devons donc en choisir un service qui accepte l'existence d'un client mail.
 - Type d'infrastructure : L'infrastructure sera [cloud (voir l'analyse) ](https://github.com/TomJcb11/Admin-II-Projet/wiki/Analyse-de-l'infrastructure-cloud).
 - sécurité : La sécurité globale du service sera sous la responsabilité du cloud. Ici dans ce service, nous nous occupons du chiffrement des mail, nous allons nous baser sur le ??hashage?? 
 
