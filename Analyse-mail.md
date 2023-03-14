@@ -1,7 +1,7 @@
 # 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service : 
 * Gestion des identités utilisateurs : chaque utilisateur doit pouvoir avoir une adresse mail avec un nom d'utilisateur et un mot de passe associé.
 * Stockage des boîtes mails : chaque utilisateur doit avoir une boîte mail pour recevoir et envoyer des mails. Le stockage doit être suffisant pour satisfaire les besoins des utilisateurs.
-* Sécurité des mails : les mails doivent être chiffrés, de l’envoie à la réception. Il faut donc un protocole de sécurité.
+* Sécurité des mails : les mails doivent être chiffrés, de l’envois à la réception. Il faut donc un protocole de sécurité.
 * Accessibilité : les utilisateurs doivent pouvoir accéder à leur boîte mail depuis n'importe quel appareil connecté à Internet, à tout moment.
 * Sauvegarde et restauration : les mails doivent être sauvegardés régulièrement pour éviter les pertes de données, et une procédure de restauration doit être mise en place en cas de besoin.
 
