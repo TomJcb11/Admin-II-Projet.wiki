@@ -52,7 +52,7 @@ En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur
 
 
 
-# Bilbiographie : /
+# Bilbiographie : 
 - [GetApp](https://fr.getapp.be/), comparateur d'application pour entreprise, consulté le 08/03/2023.
 - L'aide de [chatGPT](https://chat.openai.com/chat), utilisé sans arrêt pour cette analyse.
 - Fiche d'[Outlook](https://fr.getapp.be/software/91380/microsoft-outlook) sur le site [GetApp](https://fr.getapp.be/), consulté le 08/03/2023.
