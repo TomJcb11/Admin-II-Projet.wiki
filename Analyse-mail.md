@@ -52,15 +52,15 @@ En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur
 
 
 
-# Bilbiographie : 
-- [comparateur de technologie](https://fr.getapp.be/)
-- [l'aide de chatGPT](https://chat.openai.com/chat)
-- [Outlook](https://fr.getapp.be/search/?q=outlook)
-- [Microsoft](https://www.microsoft.com/fr-be/microsoft-365/p/outlook/CFQ7TTC0HLKQ?activetab=pivot:vued%E2%80%99ensembletab&ef_id=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&OCID=AIDcmm409lj8ne_SEM_Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&lnkd=Google_O365SMB_Brand&gclid=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB)
-- [Gmail](https://fr.getapp.be/software/91602/gmail)
-- [Wiki Gmail](https://fr.wikipedia.org/wiki/Gmail)
-- [Thunderbird](https://www.thunderbird.net/fr/features/)
-- [Thunderbird VS Outlook](https://www.outlooktransfer.com/fr/thunderbird-vs-outlook-complete-comparison/)
-- [Wiki Appel Mail](https://fr.wikipedia.org/wiki/Mail_(Apple))
-- [Postfix](https://fr.wikipedia.org/wiki/Postfix)
-- [Dovecot](https://fr.wikipedia.org/wiki/Dovecot)
+# Bilbiographie : /
+- [GetApp](https://fr.getapp.be/), comparateur d'application pour entreprise, consulté le 08/03/2023.
+- L'aide de [chatGPT](https://chat.openai.com/chat), utilisé sans arrêt pour cette analyse.
+- Fiche d'[Outlook](https://fr.getapp.be/software/91380/microsoft-outlook) sur le site [GetApp](https://fr.getapp.be/), consulté le 08/03/2023.
+- [Page d'achat sur le site de Microsoft](https://www.microsoft.com/fr-be/microsoft-365/p/outlook/CFQ7TTC0HLKQ?activetab=pivot:vued%E2%80%99ensembletab&ef_id=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&OCID=AIDcmm409lj8ne_SEM_Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB:G:s&lnkd=Google_O365SMB_Brand&gclid=Cj0KCQiA6rCgBhDVARIsAK1kGPKKbIWZ6z4eIkegZ7PAb3d21TA6X_1Hbjl13G39V2IQuqha8jjis4gaAmx0EALw_wcB)
+- Fiche d'[Gmail](https://fr.getapp.be/software/91602/gmail) sur le site [GetApp](https://fr.getapp.be/), consulté le 08/03/2023.
+- Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Gmail](https://fr.wikipedia.org/wiki/Gmail), consulté le 08/03/2023.
+- Site officel de [Thunderbird](https://www.thunderbird.net/fr/features/), consulté le 08/03/2023.
+- Page internet de comparaison de [Oultook et Thunderbird](https://www.outlooktransfer.com/fr/thunderbird-vs-outlook-complete-comparison/), consulté le 
+- Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Appel Mail](https://fr.wikipedia.org/wiki/Mail_(Apple)), consulté le 08/03/2023.
+- Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Postfix](https://fr.wikipedia.org/wiki/Postfix), consulté le 11/03/2023.
+- Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), consulté le 11/03/2023.
