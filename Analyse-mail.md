@@ -28,7 +28,7 @@
 | Mailbird | Les intégrations sont faciles et nombreuses. | N'est pas basé sur le cloud et très limité dans la gratuité. | Freemium et Premium 3€/mois. | Moyenne.| IMAP, POP, SMTP |
 | Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
 
-**_Recherche d'un service** : 
+**_Recherche d'un service_** : 
 | Solution | Protocoles | Avantages | Inconvénients | Prix|
 |-|--|---|----|-----|
 |Postfix | SMTP, LMTP | Beaucoup utilisé, très bonne sécurité, beaucoup de documentation. | Utilise qu'un seul protocole (SMTP).| Open-source. |
