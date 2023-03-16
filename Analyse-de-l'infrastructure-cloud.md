@@ -62,10 +62,10 @@ L'objectif ici étant de réfléchir si possible à une solution un peu plus ver
 
 
 ## Sources / Bibliographie
-1.  [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud)
-2. [Service d'hébergement cloud Viaduc](https://www.hebergeur.net/verifier-domaine.html?search=woodytoys)
-3.  [Service d'hébergement cloud Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/?&ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE)
-4.  [Service d'hébergement cloud Heroku](https://www.heroku.com/)
-5.  [Service d'hébergement cloud Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE)
-6. [global techradar/ quest ce que le cloud computing](https://global.techradar.com/fr-fr/news/quest-ce-que-le-cloud-computing)
-7.  [Chat GPT Saas explained](https://chat.openai.com/chat/ae702fdc-3060-4e8c-963b-46c18565be39)
+1.  [GitHub Students Pack](https://education.github.com/pack?sort=popularity&tag=Cloud) ,consulté le 9 Mars 2023
+2. [Service d'hébergement cloud Viaduc](https://www.hebergeur.net/verifier-domaine.html?search=woodytoys) ,consulté le 9 Mars 2023
+3.  [Service d'hébergement cloud Microsoft Azure](https://azure.microsoft.com/fr-fr/free/search/? &ef_id=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&OCID=AIDcmmbnk3rt9z_SEM_CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE:G:s&gclid=CjwKCAiAu5agBhBzEiwAdiR5tILRwPq62beseArDV7hcGvxeNT6WHc45zQYz_jNEBWlDKXGWXMvZshoC5doQAvD_BwE) ,consulté le 9 Mars 2023
+4.  [Service d'hébergement cloud Heroku](https://www.heroku.com/) ,consulté le 9 Mars 2023
+5.  [Service d'hébergement cloud Digital Ocean](https://www.digitalocean.com/go/cloud-hosting?utm_campaign=emea_brand_kw_en_cpc&utm_adgroup=digitalocean_droplet_exact&_keyword=digital%20ocean%20cloud&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=CjwKCAiAu5agBhBzEiwAdiR5tOelxyPEwREDfG4UGCxHA3e13Y3SJQ9iEW3r9U8qAGzHz-HKa8-9bxoC9dsQAvD_BwE) ,consulté le 9 Mars 2023
+6. [global techradar/ quest ce que le cloud computing](https://global.techradar.com/fr-fr/news/quest-ce-que-le-cloud-computing) ,consulté le 9 Mars 2023
+7.  [Chat GPT Saas explained](https://chat.openai.com/chat/ae702fdc-3060-4e8c-963b-46c18565be39) ,consulté le 9 Mars 2023
