@@ -26,7 +26,7 @@
 | Gmail | Grande capacité de stockage, il s'intègre avec le outils Google, gratuit de base. | Les limites de la gratuité sont vite arrivé. | Freemium. | Élevées. | IMAP, POP, SMTP |
 | Mozilla Thunderbird | Open source et personnalisable. | La performance peut vite chuter avec la quantité de mail. | Gratuit. | Moyenne. | IMAP, POP, SMTP |
 | Mailbird | Les intégrations sont faciles et nombreuses. | N'est pas basé sur le cloud et très limité dans la gratuité. | Freemium et Premium 3€/mois. | Moyenne.| IMAP, POP, SMTP |
-| Apple Mail | Grande complémentarité avec les produits Appel. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
+| Apple Mail | Grande complémentarité avec les produits Apple. | Fonctionne uniquement sur les appareils Apple. | Gratuit si déjà client appel. | Moyenne basse.| IMAP, POP, SMTP |
 
 **_Recherche d'un service_** : 
 | Solution | Protocoles | Avantages | Inconvénients | Prix|
