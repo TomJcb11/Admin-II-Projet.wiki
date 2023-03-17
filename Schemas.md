@@ -1,6 +1,6 @@
 # Schéma Woodytoys : 
 
-![Schéma Woodytoys](https://user-images.githubusercontent.com/114305455/226054391-1956bc95-2710-4f6a-9640-aac97a984e76.png)
+* [Schéma Woodytoys](https://user-images.githubusercontent.com/114305455/226054391-1956bc95-2710-4f6a-9640-aac97a984e76.png)
 
 
 ## Description : 
@@ -16,7 +16,7 @@ Ces trois zones sont directement connectées à internet et sont protégées par
 ***
 
 # Schéma d'infrastructure : 
-![InfraSchéma](https://user-images.githubusercontent.com/114305455/225926858-1a50dd8d-0450-45bd-b71c-baa2abc3c600.png)
+* [InfraSchéma](https://user-images.githubusercontent.com/114305455/225926858-1a50dd8d-0450-45bd-b71c-baa2abc3c600.png)
 
 ## Description : 
 La première zone est la DMZ, dans laquelle se trouvent un serveur SOA, un serveur WEB et un serveur B2B.
