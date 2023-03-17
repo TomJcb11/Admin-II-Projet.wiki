@@ -19,14 +19,14 @@ Le client demande les fonctionnalités dans le cahier de charges:
 
 CARACTERISQUES | APACHE | NGNIX
 -- | -- | --
-Fonction | serveur webserveur Proxy | serveurweb, serveurproxyEmail, proxyload-balancer
-systeme d'exploitation | toutes les plateformes unixwindows | toutes les plateforme linuxwindowsIBM AIX HP-UX
+Fonction | serveur web <br>serveur Proxy | serveur web <br> serveur proxy <br> Email proxy <br> load-balancer
+Système d'exploitation | toutes les plateformes unixwindows | toutes les plateformes unixwindows <br> IBM AIX HP-UX
 Architecture logicielle | basé sur processus/thread | basé sur les évènements
-contenus web statiques | oui | oui
-contenu web dynamique | oui | non
+Contenu web statiques | oui | oui
+Contenu web dynamique | oui | non
 HTTPS | oui | oui
 Virtual hosting | oui | oui
-documentation | tres fournie | unpeu moins fournie
+Documentation | tres fournie | unpeu moins fournie
 Configuration | par repertoire via .htaccess | limitée
 
 <!--EndFragment-->
