@@ -31,22 +31,11 @@ Configuration | par repertoire via .htaccess | limitée
 
 <!--EndFragment-->
 
-<!--StartFragment-->
 
-Solution | Open Source | Système(s) d'exploitation | Flexibilité | Prix | Performance | Documentation
--- | -- | -- | -- | -- | -- | --
-Apache | Oui | Unix et Windows | ****Modulaire | Gratuit | *Statique : Lent*Dynamique : Rapide | Très complète avec plein d'exemples
-NGINX | Oui | Unix et Windows | ****Modulaire depuis NGINX version 1.11.5 | Gratuit | **Léger et très rapide | Complète
-Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁸ | ***Lent et pas optimisé | Insuffisante
-
-<!--EndFragment-->
 *[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)
 
 **[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)
 
-***[Benchmark ( Microsoft IIS )](https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/)
-
-****Modulaire : Qui est fondé sur l'emploi du module. (Exemple : Architecture modulaire)
 
 ### 4. Choix des solutions logicielles
 #### Serveur Apache HTTPS
