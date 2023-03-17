@@ -12,4 +12,4 @@ Ces 3 Zone sont directement connecté à internet et sont protégé par un firew
 ![InfraSchéma](https://user-images.githubusercontent.com/114305455/225926858-1a50dd8d-0450-45bd-b71c-baa2abc3c600.png)
 
 ## Description : 
-ici ce trouvera la description que je vais faire.
+ici ce trouvera la description quand elle sera finie.
