@@ -34,9 +34,7 @@ Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Wind
 ### 4. Choix des solutions logicielles
 #### Serveur Apache HTTPS
 
-Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant**, Apache propose un module PHP très simple à implémenter, dont nous aurons besoin .
-Apache est aussi favoris de part sa simplicité de configuration, par rapport à NGINX. Il est beaucoup plus facile à installer et à configurer que ce dernier.
-NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, des solutions existent aussi du coté de chez Apache⁶.
+Après avoir effectué une analyse, nous avons choisi d'utiliser Apache plutôt que NGINX. Bien que NGINX soit plus performant, nous avons opté pour Apache car il propose un module PHP facile à implémenter, qui est nécessaire pour nos besoins. De plus, Apache est préféré pour sa simplicité de configuration par rapport à NGINX, étant plus facile à installer et à configurer. Bien que NGINX dispose d'un reverse proxy intégré, après discussion, nous avons constaté qu'il existe également des solutions équivalentes chez Apache. Enfin, nous avons déjà utilisé Apache ce qui nous facilitera la tache pour les différents fichiers de configurations nécessaire pour lancer un serveur Web
 ### 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 #### Pour installer la solution, voici les étapes qu'il faudra suivre :
 
