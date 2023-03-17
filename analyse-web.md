@@ -19,10 +19,7 @@ Le client demande les fonctionnalités dans le cahier de charges:
 
 CARACTERISQUES | APACHE | NGNIX
 -- | -- | --
-Fonction | serveur webserveur Proxy | serveur
- webserveur
- proxyEmail 
-proxyload-balancer
+Fonction | serveur webserveur Proxy | serveurweb, serveurproxyEmail, proxyload-balancer
 systeme d'exploitation | toutes les plateformes unixwindows | toutes les plateforme linuxwindowsIBM AIX HP-UX
 Architecture logicielle | basé sur processus/thread | basé sur les évènements
 contenus web statiques | oui | oui
@@ -54,9 +51,8 @@ Après avoir effectué une analyse, nous avons choisi d'utiliser Apache plutôt 
 * Déployer la configuration dans un container Docker sur la machine
 * Configurer le backend en PHP pour la communication avec la DB
 ## Bibliographie
-* [ChatGPT](https://chat.openai.com/chat)
-* [Serveur Web](https://fr.wikipedia.org/wiki/Serveur_web)
-* [Apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
-* [NGINX](https://fr.wikipedia.org/wiki/NGINX)
-* [Microsoft IIS](https://fr.wikipedia.org/wiki/Internet_Information_Services)
-* [Apache Security tips](https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html)
+* ChatGPT, [En ligne], https://chat.openai.com/chat, (Consulté le 10 mars 2023)
+* Wikipedia, Serveur web, [En ligne], https://fr.wikipedia.org/wiki/Serveur_web, (Consulté le 10 mars 2023)
+* Wikipedia, Apache HTTP Server, [En ligne], https://fr.wikipedia.org/wiki/Apache_HTTP_Server, (Consulté le 10 mars 2023)
+* Wikipedia, NGINX, [En ligne], https://fr.wikipedia.org/wiki/NGINX, (Consulté le 10 mars 2023)
+* Apache, Conseils sur la sécurité, [En ligne], https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html, (Consulté le 10 mars 2023)
