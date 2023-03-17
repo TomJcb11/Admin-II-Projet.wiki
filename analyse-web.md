@@ -19,7 +19,10 @@ Le client demande les fonctionnalités dans le cahier de charges:
 
 CARACTERISQUES | APACHE | NGNIX
 -- | -- | --
-Fonction | serveur webserveur Proxy | serveur webserveur proxyEmail proxyload-balancer
+Fonction | serveur webserveur Proxy | serveur
+ webserveur
+ proxyEmail 
+proxyload-balancer
 systeme d'exploitation | toutes les plateformes unixwindows | toutes les plateforme linuxwindowsIBM AIX HP-UX
 Architecture logicielle | basé sur processus/thread | basé sur les évènements
 contenus web statiques | oui | oui
