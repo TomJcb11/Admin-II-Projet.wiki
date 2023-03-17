@@ -13,7 +13,7 @@ Le client demande les fonctionnalités dans le cahier de charges:
 ### Descriptif des solutions possibles
 * Apache : Le plus populaire, a été crée par la fondation Apache en 1995, il propose un serveur HTTP classique
 * NGINX : Le plus performant, écrit par Igor Sysoev en 2004 , il propose un serveur Web en plus d'un reverse proxy
-* IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51
+
 
 <!--StartFragment-->
 
