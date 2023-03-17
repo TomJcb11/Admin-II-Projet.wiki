@@ -17,4 +17,10 @@ Ces trois zones sont directement connectées à internet et sont protégées par
 ![InfraSchéma](https://user-images.githubusercontent.com/114305455/225926858-1a50dd8d-0450-45bd-b71c-baa2abc3c600.png)
 
 ## Description : 
-L'infrastructure de Wood
+La première zone est la DMZ, dans laquelle se trouvent un serveur SOA, un serveur WEB et un serveur B2B.
+
+La deuxième zone est l'intranet, dans laquelle se trouvent le serveur Mail, le résolveur, le SOA interne et le serveur WEB directement connecté à une base de données.
+
+La troisième zone est le LAN avec les ordinateurs habituels tels que le hangar, l'atelier et le directeur. Dans cette zone, il y a également une autre zone LAN avec tous les employés de l'entreprise tels que le comptable, le commercial et le secrétaire.
+
+Ces trois zones sont connectées grâce à un switch de couche 3.
