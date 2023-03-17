@@ -26,7 +26,7 @@ Contenu web statiques | oui | oui
 Contenu web dynamique | oui | non
 HTTPS | oui | oui
 Virtual hosting | oui | oui
-Documentation | tres fournie | unpeu moins fournie
+Documentation | tres fournie | un peu moins fournie
 Configuration | par repertoire via .htaccess | limitée
 
 <!--EndFragment-->
