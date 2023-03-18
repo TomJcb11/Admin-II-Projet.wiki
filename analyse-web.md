@@ -24,7 +24,7 @@ Alors que le site statique sera simplement implémenté avec du HTML/CSS.
 CARACTERISQUES | APACHE | NGNIX
 -- | -- | --
 Fonction | serveur web <br>serveur Proxy | serveur web <br> serveur proxy <br> Email proxy <br> load-balancer
-Système d'exploitation | toutes les plateformes unixwindows | toutes les plateformes unixwindows <br> IBM AIX HP-UX
+Système d'exploitation | toutes les plateformes unixwindows | toutes les plateformes unixwindows 
 Architecture logicielle | basé sur processus/thread | basé sur les évènements
 Contenu web statiques | oui | oui
 Contenu web dynamique | oui | non
