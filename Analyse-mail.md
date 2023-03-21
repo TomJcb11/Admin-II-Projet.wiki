@@ -48,7 +48,7 @@ J'ai choisi de travailler avec Postfix et Dovecot pour les services mail.
 
 # 5. Solution finale :
 
-En conclusion, nous allons implémenter notre propre serveur mil à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook comme client mail ainsi que Postfix et Dovecot comme service mail.
+En conclusion, nous allons implémenter notre propre serveur mail à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook comme client mail ainsi que Postfix et Dovecot comme service mail.
 
 
 
