@@ -11,7 +11,7 @@ Les biens à protéger dans un service DNS peuvent inclure :
    
 | Vulnérabilité | Moyen d'exploitation | Fréquence | Impact | Contre-mesures |
 | --- | --- | --- | --- | --- |
-| Attaques par déni de service (DDoS) | Inondation de requêtes DNS | Élevée | Élevé (interruption complète du service DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion (+ log) |
+| Attaques par déni de service (DDoS) | Inondation de requêtes DNS | Élevée | Élevé (interruption complète du service DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion (<span style="color:red">+ log </span>) |
 | Attaques de phishing | Hameçonnage, redirection vers des sites malveillants | Moyenne à élevée | Moyen à élevé (divulgation d'informations d'identification, compromission de la zone DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion, utilisation de techniques d'authentification et d'autorisation |
 | Vol ou compromission d'informations d'identification | se procurer l'accès au traffic grace à quelqun | Moyenne à élevée | Moyen à élevé (accès au service DNS) | Sensibiliser le personnel au caractère confidentiel et sécurisé du traffic DNS( p/ex ne pas ecrire ses mot de passe pro sur le porte du frigo) |
 | Injection de requêtes DNS malveillantes | Spoofing d'adresses IP, utilisation de requêtes malveillantes, cache poisoning | Moyenne | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS) | Utilisation de signatures DNSSEC |
