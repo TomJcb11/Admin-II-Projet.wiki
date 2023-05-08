@@ -16,6 +16,5 @@
 
 * La configuration du DNS cache : Un DNS cache peut aider à réduire la charge sur votre serveur DNS principal et peut également aider à atténuer les attaques de type DDoS.
 
-* La séparation des services : Il est recommandé de séparer les services DNS du reste de vos services réseau pour éviter toute contamination en cas d'attaque.
-
+* La séparation des services : il est primordial (ou dumoins plus sécurisé) de séparer les zones publiques des zones privées car elles sont sensées être indépendantes et donc n'ont pas besoin d'être liée. 
 ### Il est important de noter que la mise en place de plusieurs de ces mesures de sécurité est souvent nécessaire pour assurer une protection optimale de votre service DNS.
