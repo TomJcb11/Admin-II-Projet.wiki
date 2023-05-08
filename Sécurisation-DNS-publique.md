@@ -12,7 +12,8 @@
 
 * La mise en place du protocole DNSSEC (DNS Security Extensions) : DNSSEC permet de sécuriser les informations DNS en utilisant la cryptographie à clé publique.
 
-* La surveillance des journaux d'activité (logs) : Surveillez régulièrement les journaux d'activité de votre serveur DNS pour détecter toute activité suspecte ou anormale. Un grand volume de requêtes peut vouloir dire plusieurs choses : 
+* La surveillance des journaux d'activité (logs) : 
+Surveillez régulièrement les journaux d'activité de votre serveur DNS pour détecter toute activité suspecte ou anormale , en effet un grand volume de requêtes peut vouloir dire plusieurs choses : 
     * une tentative d'attaque DDoS 
     * une recherche sur une addresse ou un domaine couramment effectuée (intéressant à ajouter au cache s'il y en a un).
 
