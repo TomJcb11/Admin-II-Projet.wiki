@@ -16,7 +16,7 @@ Les biens à protéger dans un service DNS peuvent inclure :
 | Vol ou compromission d'informations d'identification | se procurer l'accès au traffic grace à quelqun | Moyenne à élevée | Moyen à élevé (accès au service DNS) | Sensibiliser le personnel au caractère confidentiel et sécurisé du traffic DNS (p/ex ne pas ecrire ses mot de passe pro sur le porte du frigo) |
 | Injection de requêtes DNS malveillantes | Spoofing d'adresses IP, utilisation de requêtes malveillantes, cache poisoning | Moyenne | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS) | Utilisation de signatures **DNSSEC** |
 | Vulnérabilités du logiciel | Exploitation de vulnérabilités connues | Faible à élevée | Faible à élevé (dépend de la gravité de la vulnérabilité et de l'impact sur le serveur DNS) | Mises à jour régulières du logiciel du serveur DNS |
-| Accès non autorisé à la zone DNS | Utilisation d'informations d'identification volées ou compromises | Faible à moyenne | Moyen (modification de la zone DNS) | Utilisation de techniques d'authentification et d'autorisation |
+
 
 
 
