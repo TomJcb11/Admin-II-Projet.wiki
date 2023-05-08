@@ -8,7 +8,7 @@
     * Sous forme de Whitelist : on stipule explicitement les addresses et/ou domaines autorisés.
     * Sous forme de Blacklist : on stipule explicitement les addresses et/ou domaines auxquels on empêche l'accès. 
 
-* La mise en place d'un pare-feu : Un pare-feu peut empêcher les attaques de type DDoS (Distributed Denial of Service) et les tentatives de piratage.
+* La mise en place d'un pare-feu : Un pare-feu peut empêcher les attaques de type DDoS (Distributed Denial of Service) et les tentatives de piratage. (inhérent à microsft azure normalement)
 
 * La mise en place du protocole DNSSEC (DNS Security Extensions) : DNSSEC permet de sécuriser les informations DNS en utilisant la cryptographie à clé publique.
 
