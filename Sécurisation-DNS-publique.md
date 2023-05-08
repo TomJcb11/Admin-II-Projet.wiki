@@ -1,15 +1,17 @@
 # Les différents types de sécurisation d'un service DNS
 
-## Il existe plusieurs méthodes pour sécuriser un service DNS (Domain Name System), notamment :
+## Il existe plusieurs méthodes pour sécuriser un service DNS (Domain Name System) avant tout , notez que 
 
-### La mise à jour régulière de votre logiciel DNS : Il est important de maintenir votre logiciel DNS à jour avec les derniers patch de sécurité pour éviter toute vulnérabilité connue.
+La mise à jour régulière du logiciel du DNS : Il est important de le maintenir à jour avec les derniers patch de sécurité pour éviter toute vulnérabilité connue.
 
 ###  La configuration des ACL (Access Control List) : Les ACL vous permettent de contrôler les adresses IP et les domaines autorisés à accéder à votre serveur DNS.
    
    * Sous forme de Whitelist : on stipule explicitement les addresses et/ou domaines autorisés.
    * Sous forme de Blacklist : on stipule explicitement les addresses et/ou domaines auxquels on empêche l'accès. 
 
-###  La mise en place d'un pare-feu : Un pare-feu peut empêcher les attaques de type DDoS (Distributed Denial of Service) et les tentatives de piratage. (inhérent à microsft azure normalement)
+###  La mise en place d'un pare-feu : 
+
+Un pare-feu peut empêcher les attaques de type DDoS (Distributed Denial of Service) et les tentatives de piratage. (inhérent à microsft azure normalement)
 
 ### La mise en place du protocole DNSSEC (DNS Security Extensions) : DNSSEC permet de sécuriser les informations DNS en utilisant la cryptographie à clé publique.
 
