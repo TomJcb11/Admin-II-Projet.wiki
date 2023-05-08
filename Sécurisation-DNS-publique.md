@@ -19,10 +19,13 @@ Les biens à protéger dans un service DNS peuvent inclure :
 
 # 3. Moyens mis en place
 
-ajout d'un système de log ou journaux d'activités pour permettre de voir si on constate que trop de traffic indésirable
-(ajout d'Access Control List ACL ) à voir si possible dans les délais
-ajout d'un DNSSEC pour crypter le message qui n'est pas déchifrable et donc pas altérable 
+## ajout d'un système de log ou journaux d'activités pour permettre de voir si on constate que trop de traffic indésirable
 
+## ajout d'un DNSSEC pour crypter le message qui n'est pas déchifrable et donc pas altérable 
+
+## (ajout d'Access Control List ACL ) 
+
+à voir si possible dans les délais
 
 
 
