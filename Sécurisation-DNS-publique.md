@@ -11,11 +11,12 @@ Les biens à protéger dans un service DNS peuvent inclure :
    
 | Vulnérabilité | Moyen d'exploitation | Fréquence | Impact | Contre-mesures |
 | --- | --- | --- | --- | --- |
-| Attaques par déni de service (DDoS) | Inondation de requêtes DNS | Élevée | Élevé (interruption complète du service DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion |
+| Attaques par déni de service (DDoS) | Inondation de requêtes DNS | Élevée | Élevé (interruption complète du service DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion (+ log) |
 | Attaques de phishing | Hameçonnage, redirection vers des sites malveillants | Moyenne à élevée | Moyen à élevé (divulgation d'informations d'identification, compromission de la zone DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion, utilisation de techniques d'authentification et d'autorisation |
-| Injection de requêtes DNS malveillantes | Spoofing d'adresses IP, utilisation de requêtes malveillantes | Moyenne | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS) | Utilisation de signatures DNSSEC |
+| Vol ou compromission d'informations d'identification | Utilisation de techniques d'ingénierie sociale ou d'exploitation de vulnérabilités connues | Moyenne à élevée | Moyen à élevé (accès au service DNS) | Utilisation de techniques d'authentification et d'autorisation |
+| Injection de requêtes DNS malveillantes | Spoofing d'adresses IP, utilisation de requêtes malveillantes, cache poisoning | Moyenne | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS) | Utilisation de signatures DNSSEC |
 | Vulnérabilités du logiciel | Exploitation de vulnérabilités connues | Faible à élevée | Faible à élevé (dépend de la gravité de la vulnérabilité et de l'impact sur le serveur DNS) | Mises à jour régulières du logiciel du serveur DNS |
 | Accès non autorisé à la zone DNS | Utilisation d'informations d'identification volées ou compromises | Faible à moyenne | Moyen (modification de la zone DNS) | Utilisation de techniques d'authentification et d'autorisation |
-| Vol ou compromission d'informations d'identification | Utilisation de techniques d'ingénierie sociale ou d'exploitation de vulnérabilités connues | Moyenne à élevée | Moyen à élevé (accès au service DNS) | Utilisation de techniques d'authentification et d'autorisation |
+
 
 
