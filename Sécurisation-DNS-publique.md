@@ -1,30 +1,10 @@
-# Les différents types de sécurisation d'un service DNS
+# 1. Quels sont les biens à protéger?
 
-## Il existe plusieurs méthodes pour sécuriser un service DNS (Domain Name System) avant tout , notez que 
-
-La mise à jour régulière du logiciel du DNS : Il est important de le maintenir à jour avec les derniers patch de sécurité pour éviter toute vulnérabilité connue.
-
-###  La configuration des ACL (Access Control List) : 
-Les ACL vous permettent de contrôler les adresses IP et les domaines autorisés à accéder à votre serveur DNS.
-   
-   * Sous forme de Whitelist : on stipule explicitement les addresses et/ou domaines autorisés.
-   * Sous forme de Blacklist : on stipule explicitement les addresses et/ou domaines auxquels on empêche l'accès. 
-
-###  La mise en place d'un pare-feu : 
-
-Un pare-feu peut empêcher les attaques de type DDoS (Distributed Denial of Service) et les tentatives de piratage. (inhérent à microsoft azure normalement)
-
-
-
-###  La surveillance des journaux d'activité (logs) : 
-Surveillez régulièrement les journaux d'activité de votre serveur DNS pour détecter toute activité suspecte ou anormale , en effet un grand volume de requêtes peut vouloir dire plusieurs choses : 
+Les biens à protéger dans un service DNS peuvent inclure :
+- Les fichiers de zone DNS
+- les informations concernant les nom de domaines et les adresses ip 
+- Les connexions réseau utilisées pour accéder au service DNS
+- Les configurations du serveur DNS
+- les permissions de solliciter le DNS (intégerer white- et black-list)
     
-   * une tentative d'attaque DDoS 
-   * une recherche sur une addresse ou un domaine couramment effectuée (intéressant à ajouter au cache s'il y en a un).
-
-
-### La séparation des services : il est primordial (ou dumoins plus sécurisé) de séparer les zones publiques des zones privées car elles sont sensées être indépendantes et donc n'ont pas besoin d'être liée. 
-
-### La mise en place du protocole DNSSEC (DNS Security Extensions) : DNSSEC permet de sécuriser les informations DNS en utilisant la cryptographie à clé publique.
-
-## Il est important de noter que la mise en place de plusieurs de ces mesures de sécurité est souvent nécessaire pour assurer une protection optimale de votre service DNS.
+    
