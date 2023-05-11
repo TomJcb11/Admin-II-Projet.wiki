@@ -34,4 +34,11 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
 - Utilisation d'un MSA afin de chiffrer les mails lors de l'envoi.
 - Utilisation du protocole TLS afin de chiffrer les communications entre deux serveurs mail.
 - Mettre des RECORDS SPF dans le DNS afin de certifier l'identité de l'envoyeur du mail et ainsi éviter les spoofing. 
-à continuer... 
+- Mettre en place des filtrage anti-spam.
+- Sécurisé la connexion avec les différents serveurs mail avec un certificat SSL/TLS.
+- Utilisation de signatures numériques pour garantir l'intégrité des messages et éviter la modification des données lors de la transmission.
+- Surveillance régulière des performances des serveurs de messagerie pour détecter les éventuelles attaques par déni de service et prendre les mesures nécessaires pour rétablir le service.
+
+# 5. Mise en place des contre-mesures
+
+# 6. ...
