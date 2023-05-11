@@ -41,7 +41,13 @@ $stmt->execute();					  # Execute la requête SQL" tabindex="0" role="button" st
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
     </clipboard-copy>
-  
+
+## Infos sur la base de données
+
+- Possibilité de créer des fichiers textes contenant les mots de passe.
+- Utiliser des secrets dans docker-compose en indiquant le chemin vers les fichiers txt.
+- Supprimer les fichier textes.
+
 # Source
 - [How to Protect Against DDoS Attacks. (2022). Retrieved 3 May 2022 ](https://www.freecodecamp.org/news/protect-against-ddos-attacks/)
 - [PHP mysqli prepare() Function. (2022). Retrieved 3 May 2022](https://www.w3schools.com/php/func_mysqli_prepare.asp)
