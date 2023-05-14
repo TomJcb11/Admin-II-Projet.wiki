@@ -57,7 +57,16 @@ Le service DNS interne (SOA) est décomposé de la façon suivante :
 - on définit son paramètre _listen-on port 53_ car on veut simplement lui proposer du traffic DNS et rien d'autre .
 - on définit son paramètre _allow-query_ à tous le réseau interne _172.16.0.0/16_
 - on déclare toutes les zones que le DNS doit connaitre et dans quel fichier se trouvge les informations de ces dites zones . 
-- 
+### le fichier de la zone forward _intranet.woodytoys_
+- on définit ici des informations basiques tel que le raffraichissement en seconde , le time-to-live, ...
+- on déclare pour chacun des services internes ( _soa_, _resolv_, _www_, _mail_) l'addresse ip qui leur est attribuée dans le réseau interne 
+### le fichier de la zone  reverse _intranet.woodytoys_
+- on définit ici des informations basiques tel que le raffraichissement en seconde , le time-to-live, ...
+- on déclare pour chacunes des addresse ip le nom de domaine attribué au service dans le réseau interne ( _soa_, _resolv_, _www_, _mail_)
+### le dockerfile 
+- pour le fonctionnement normal d'un serveur SOA nous avons besoins d'ajouter les différents fichiers mentionnés plus haut de la manière suivante _COPY forward.intranet_soa /etc/bind/_  ce qui revient à dire prend à telle addresse le fichier nommé de cette facon 
+- à l'intérieur du docker compose nous allons overwrite le fichier resolv.conf avec l'addresse ip du DNS de façon à ce que les requêtes passent par ce serveur 
+- on expose le port 53 pour les protocole TCP et UDP qui sont les protocoles sur lesquels repose le DNS 
 ## Configurations : 
 ## Commandes à connaitre : 
 ## Maintenance :  
