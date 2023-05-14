@@ -23,12 +23,34 @@ Le dockerfile installe également des outils tel que `net-tools`, `nano`, `nmap`
 - Pour supprimer un utilisateur : `userdel -f [Monsieur_Noel]`
 
 ## Envois de mail : 
-l'envois ce fait actuellement par `telnet` comme vu installé au dessus, mais cela n'empêche pas l'installation et l'utilisation de `mutt` à l'avenir...
+Les envois se font actuellement par `telnet` comme vu installé au dessus, mais cela n'empêche pas l'installation et l'utilisation de `mutt` à l'avenir...
+### Telnet : 
+Voici comment on envois un mail via `telnet` : 
 
+**/!\ Le destinataire doit au préalablement avoir été créé en tant qu'utilisateur !**
+```
+MAIL FROM: [expéditeur]
+RCPT TO: [destinataire]
+DATA
+[MESSAGE D'AMOUR POUR MONSIEUR NOEL]
+.
+quit
+```
+Le mail est alors envoyé grâce à postfix grâce au protocole SMTP et alors Dovecot le reçoit grâce aux protocoles IMAP et POP3.
+Docevot créé un fichier au nom de l'utilisateur qui l'a reçut et place ce fichier dans `/var/mail/[destinataire].txt`
+
+## Maintenance : 
+Afin de maintenir les services et le bon fonctionnement du server mail, il est important de régulièrement faire des mises à jour.
+Pour faire des mises à jour sur les services, rien de plus simple : 
+- Vous devez arrêter les services si ils sont allumé : `postfix stop` et `service dovecot stop`.
+- Vous devez faire les mettre à jour ainsi que la version `apt-get` : `apt-get update`, `` et `apt-get postfix`.
+- Ensuite vous pouvez redémarrer vos services : `postfix start` et `service dovecot start`.
+ 
 ***
 
 # DNS : 
 
 ***
+
 
 # WEB : 
