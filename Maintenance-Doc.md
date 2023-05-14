@@ -70,7 +70,7 @@ Le service DNS interne (SOA) est décomposé de la façon suivante :
 - on run la commande suivante _RUN apt-get install net-tools dnsutils nano -y _ ce qui nous permet d'ajoputer au serveur les commandes telles que dig que nous utiliserons par exemple pour tester l'efficacité du soa (DNS).
 
 ## Commandes à connaitre :  pour tester l'efficacité du serveur soa (DNS) nous pouvons procéder de plusieurs façons:
--dig et dig-x 
+- dig et dig-x 
 ## Maintenance :  
 ***
 
