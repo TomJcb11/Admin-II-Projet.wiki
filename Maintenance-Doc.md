@@ -78,6 +78,19 @@ Le service DNS interne (SOA) est décomposé de la façon suivante :
 
 ![image](https://github.com/TomJcb11/Admin-II-Projet/assets/113931682/795a2a3b-1e79-4e14-8d59-661e915baf14)
 
+- nslookup sur une adresse
+
+![image](https://github.com/TomJcb11/Admin-II-Projet/assets/113931682/cdce561d-62a6-442a-8a2e-6fa329bf1762)
+
+- nslookup sur un nom de domaine
+
+![image](https://github.com/TomJcb11/Admin-II-Projet/assets/113931682/ad55cd8f-5dfc-48d9-bd56-b3f06326a742)
+
+- ping
+
+![image](https://github.com/TomJcb11/Admin-II-Projet/assets/113931682/47d6493e-70fc-45a3-9467-df2747767509)
+
+
 ## Maintenance :  
 Afin de maintenir les services et le bon fonctionnement du server mail, il est important de régulièrement faire des mises à jour.
 Pour faire des mises à jour sur les services, rien de plus simple : 
