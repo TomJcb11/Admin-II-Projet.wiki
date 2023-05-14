@@ -51,7 +51,13 @@ Pour faire des mises à jour sur les services, rien de plus simple :
 # DNS : 
 
 Le service DNS interne (SOA) est décomposé de la façon suivante :     
-- rfgrstf
+### Le fichier de configuration named.conf propre au DNS 
+- on définit l'option _directory_ qui spécifie où ce fichier de configuration va se trouver sur le serveur bind "/var/cache/bind" . 
+- on empêche la récursion afin d'éviter des problèmes de sécurité, seul le résolveur est autorisé à effectuer de la récursion .
+- on définit son paramètre _listen-on port 53_ car on veut simplement lui proposer du traffic DNS et rien d'autre .
+- on définit son paramètre _allow-query_ à tous le réseau interne _172.16.0.0/16_
+- on déclare toutes les zones que le DNS doit connaitre et dans quel fichier se trouvge les informations de ces dites zones . 
+- 
 ## Configurations : 
 ## Commandes à connaitre : 
 ## Maintenance :  
