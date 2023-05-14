@@ -6,6 +6,9 @@ Le serveur mail est divisé en deux services : `postfix` et `dovecot`. Les fichi
 
 # Configurations : 
 - Pour **Postfix** : le fichier de config `main.cf` se trouve dans `/etc/postfix, il est placé là grâce au dockerfile. 
+- Pour **Dovecot** : le fichier de config `dovecot.conf` se trouve dans `/etc/dovecot`, lui aussi est placé là par le dockerfile. 
+
+Le dockerfile installe également des outils tel que `net-tools`, `nano`, `nmap` et surtout pour pour l'envois et la réception des mail : `telnet`
 
 ***
 
