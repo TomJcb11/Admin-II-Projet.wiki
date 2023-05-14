@@ -1,4 +1,6 @@
 # Mail:
+Loïc Dero
+HE201912
 
 Le serveur mail est divisé en deux services : `postfix` et `dovecot`. Les fichiers de configuration de chaque service se trouvent dans leurs dossiers respectifs.
 
