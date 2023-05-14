@@ -43,7 +43,7 @@ Docevot créé un fichier au nom de l'utilisateur qui l'a reçut et place ce fic
 Afin de maintenir les services et le bon fonctionnement du server mail, il est important de régulièrement faire des mises à jour.
 Pour faire des mises à jour sur les services, rien de plus simple : 
 - Vous devez arrêter les services si ils sont allumé : `postfix stop` et `service dovecot stop`.
-- Vous devez faire les mettre à jour ainsi que la version `apt-get` : `apt-get update`, `` et `apt-get postfix`.
+- Vous devez faire les mettre à jour ainsi que la version `apt-get` : `apt-get update dovecot`, `` et `apt-get update postfix`.
 - Ensuite vous pouvez redémarrer vos services : `postfix start` et `service dovecot start`.
  
 ***
