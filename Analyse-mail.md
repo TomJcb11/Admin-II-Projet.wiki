@@ -64,3 +64,7 @@ En conclusion, nous allons implémenter notre propre serveur mail à l'intérieu
 - Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Appel Mail](https://fr.wikipedia.org/wiki/Mail_(Apple)), consulté le 08/03/2023.
 - Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Postfix](https://fr.wikipedia.org/wiki/Postfix), consulté le 11/03/2023.
 - Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), consulté le 11/03/2023.
+
+
+Loïc Dero
+HE201912
