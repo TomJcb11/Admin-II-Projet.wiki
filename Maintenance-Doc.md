@@ -22,6 +22,8 @@ Le dockerfile installe également des outils tel que `net-tools`, `nano`, `nmap`
 - Pour ajouter un utilisateur : `adduser [Monsieur_Noel]`
 - Pour supprimer un utilisateur : `userdel -f [Monsieur_Noel]`
 
+## Envois de mail : 
+l'envois ce fait actuellement par `telnet` comme vu installé au dessus, mais cela n'empêche pas l'installation et l'utilisation de `mutt` à l'avenir...
 
 ***
 
