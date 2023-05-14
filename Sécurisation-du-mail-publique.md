@@ -16,7 +16,7 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
 - Usurpation d'identité.
 
 ## Disponibilité : 
-## Nous risquons : 
+### Nous risquons : 
 - Une surcharge du service mail depuis une attaque par déni de service en ciblant le MTA.
 - Une utilisation du MTA comme Open Relay pour spam, ce qui entrainerait un blacklistage de notre MTA.
 
