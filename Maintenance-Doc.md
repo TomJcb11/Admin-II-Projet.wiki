@@ -79,6 +79,9 @@ Le service DNS interne (SOA) est décomposé de la façon suivante :
 ![image](https://github.com/TomJcb11/Admin-II-Projet/assets/113931682/795a2a3b-1e79-4e14-8d59-661e915baf14)
 
 ## Maintenance :  
+Afin de maintenir les services et le bon fonctionnement du server mail, il est important de régulièrement faire des mises à jour.
+Pour faire des mises à jour sur les services, rien de plus simple : 
+- Vous devez faire les mettre à jour ainsi que la version `apt-get` : `apt-get install net-tools dnsutils nano -y`
 ***
 
 
