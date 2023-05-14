@@ -2,18 +2,15 @@
 Loïc Dero
 HE201912
 
-Le serveur mail est divisé en deux services : `postfix` et `dovecot`. Les fichiers de configuration de chaque service se trouvent dans leurs dossiers respectifs.
+Le serveur mail est divisé en deux services : `postfix` et `dovecot`. Les fichiers de configuration de chaque service se trouvent dans leurs dossiers respectifs. Nous avons également mis en place des log pour que chaque services puissent avoir des traces de ce qui se passe et ainsi avoir plus facile à troubleshooter en cas en panne.
 
-## Gestion des nouveaux utilisateurs:
+# Configurations : 
+- Pour **Postfix** : le fichier de config `main.cf` se trouve dans `/etc/postfix, il est placé là grâce au dockerfile. 
 
-Pour ajouter de nouveaux utilisateurs et leur donner accès à leur boîte mail, vous pouvez utiliser la commande `adduser` sur le conteneur du serveur mail. N'oubliez pas de définir un mot de passe pour l'utilisateur à l'aide de la commande `passwd`.
-
-(De même, lorsqu'un employé quitte l'entreprise, il est important de supprimer ses données d'authentification pour l'empêcher d'envoyer des spams avec l'adresse e-mail de l'entreprise.)
-
-## Postfix: 
-
-## Dovecot :
+***
 
 # DNS : 
+
+***
 
 # WEB : 
