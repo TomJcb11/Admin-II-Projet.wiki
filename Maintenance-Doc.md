@@ -101,3 +101,6 @@ Pour faire des mises à jour sur les services, rien de plus simple :
 
 
 # WEB : 
+Le service Web est décomposé de façon suivante :
+### un fichier de configuration du site interne
+- 
