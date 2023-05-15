@@ -101,6 +101,150 @@ Pour faire des mises à jour sur les services, rien de plus simple :
 
 
 # WEB : 
-Le service Web est décomposé de façon suivante :
-### un fichier de configuration du site interne
-- 
+Le service Web est composé en deux dossiers :
+## ERP
+### Ce dossier est décomposé en plusieurs fichiers : 
+Un fichier <code> config </code> qui configure le site interne:
+
+```
+<VirtualHost *:80>
+	ServerAdmin l.delbrouck@students.ephec.be
+        ServerName intranet.woodytoys.be
+	DocumentRoot /var/www/html
+    
+
+    <Directory  "/var/www/html">
+        Options Indexes FollowSymLinks 
+        AllowOverride all 
+        allow from all
+    </Directory>
+
+	ErrorLog ${APACHE_LOG_DIR}/error.log
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+</VirtualHost> 
+
+```
+Un fichier `www` qui configure l'affichage avec le php:
+
+``` 
+<!-- Page html de l'intranet -->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>WoodyToys</title>
+</head>
+<body>
+<div>
+    <h3>Articles en ventes</h3>
+<?php
+$servername = "db";
+$username = "admin";
+$password = "root";
+$dbname = "woodytoys_db";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// Perform SQL query
+$sql = "SELECT * FROM articles";
+$result = $conn->query($sql);
+
+// Print results
+if ($result->num_rows > 0) {
+    while($row = $result->fetch_assoc()) {
+        echo "Nom: " . $row["nom"] . " - Prix: " . $row["prix"] . "<br>";
+    }
+} else {
+    echo "0 results";
+}
+
+$conn->close();
+?>
+</div>
+
+
+</body>
+</html>
+```
+Et pour finir le Dockerfile qui va installer tout ce qui est nécessaire au bon fonctionnement du conteneur web:
+```
+FROM php:7.4-apache
+
+RUN apt-get update && apt-get upgrade -y
+RUN apt-get install nano -y
+RUN docker-php-ext-install mysqli pdo pdo_mysql
+
+COPY ./www/index.php /var/www/html/index.php
+COPY ./config/sites-available/local.conf /etc/apache2/sites-available/local.conf
+COPY ./config/apache2.conf /etc/apache2/apache2.conf
+COPY ./config/dir.conf /etc/apache2/mods-available/dir.conf
+
+RUN a2ensite local.conf
+
+EXPOSE 80/tcp
+
+```
+
+
+
+## BDD
+### Ce dossier est décomposé en plusieurs fichiers : 
+Un fichier `config` qui contient le fichier sql permettant de créer la base de Données
+```
+USE woodytoys_db;
+
+CREATE TABLE `articles` (
+  `nom` varchar(45) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `prix` int DEFAULT NULL
+);
+
+
+INSERT INTO `woodytoys_db`.`articles`
+(`nom`,
+`prix`)
+VALUES
+("table", 40),("chaise", 20),("cheval a bascule",150),("table de chevet",25),("armoire",45),("lit",100),("bureau",125);
+
+GRANT ALL PRIVILEGES ON woodytoys_db.* TO 'admin';
+
+```
+Un fichier `Dockerfile`  qui va installer tout ce qui est nécessaire au bon fonctionnement du conteneur bdd:
+```
+FROM mysql:latest
+
+
+
+ENV MYSQL_USER=admin
+ENV MYSQL_PASSWORD=root
+ENV MYSQL_DATABASE=woodytoys_db
+
+COPY ./woodytoys_db/mysql.conf.d /etc/mysql/mysql.conf.d
+COPY ./woodytoys_db/mysql.sql /docker-entrypoint-initdb.d/
+
+
+
+EXPOSE 3306
+```
+
+## Maintenance
+### Ajouter un site web
+- Ajouter un fichier de configuration VirtualHost dans `/etc/apache2/sites-available`
+- Créer un dossier au nom du site dans `/var/www`
+- Copier les fichier du site dans le dossier précédemment créé (dans /var/www)
+- Relancer le service apache2 `service apache2 restart`
+### Mise à jour
+Afin de maintenir les services et le bon fonctionnement du server web, il est important de régulièrement faire des mises à jour.
+Pour faire des mises à jour sur les services, rien de plus simple : 
+- Vous devez faire les mettre à jour ainsi que la version `apt-get` : `apt-get install net-tools dnsutils nano -y`
+***
+
+
