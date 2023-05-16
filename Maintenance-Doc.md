@@ -49,7 +49,7 @@ Pour faire des mises à jour sur les services, rien de plus simple :
 ***
 
 # DNS : 
-
+Thomas Jacob HE202166
 Le service DNS interne (SOA) est décomposé de la façon suivante :     
 ### Le fichier de configuration named.conf propre au DNS 
 - on définit l'option _directory_ qui spécifie où ce fichier de configuration va se trouver sur le serveur bind "/var/cache/bind" . 
@@ -101,6 +101,7 @@ Pour faire des mises à jour sur les services, rien de plus simple :
 
 
 # WEB : 
+Louis Delbrouck HE202149
 Le service Web est composé en deux dossiers :
 ## ERP
 ### Ce dossier est décomposé en plusieurs fichiers : 
