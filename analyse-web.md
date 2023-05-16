@@ -18,7 +18,7 @@ Alors que le site statique sera simplement implémenté avec du HTML/CSS.
 ### Présentation des logiciels
 - Apache est un service web gratuit très populaire, de nombreux site sont réalisé car il s'est imposé comme le plus populaire depuis sa création en 1995. De ce fait de nombreux exemples/tutos et documentations sont disponible.
 
-- Nginx est de plus en plus populaire, en 2019 il est même passé devant Apache en terme de popularité. Il est considéré comme un des plus performants¹.
+- Nginx est de plus en plus populaire, en 2019 il est même passé devant Apache en terme de popularité. Il est considéré comme un des plus performants.
 
 - Microsoft IIS est un service proposé par Microsoft, il est moins répandu que Apache ou Nginx. Il est tout aussi performant que ses concurrents mais contrairement à eux, son développement n'est pas open source et son utilisation est limité à Windows.
 
@@ -72,7 +72,7 @@ Ensuite en délibérant entre Apache et NGINX, nous avons choisi d'utiliser Apac
 * Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
 * Mettre en place HTTPS
 * Déployer la configuration dans un container Docker sur la machine
-* Configurer le backend en PHP pour la communication avec la DB
+* Configurer le backend en PHP pour la communication avec la DB en mysql
 ## Base de données
 
 Nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormément de choix d'implémentation différentes. une solution à été trouvée [ici](https://hub.docker.com/_/mysql)
