@@ -16,11 +16,11 @@ Alors que le site statique sera simplement implémenté avec du HTML/CSS.
 ## 3. Identification des choix architecturaux à poser 
 
 ### Présentation des logiciels
-- Apache est un service web gratuit très populaire, de nombreux site sont réalisé car il s'est imposé comme le plus populaire[1] depuis sa création en 1995. De ce fait de nombreux exemples/tutos et documentations sont disponible.
+- Apache est un service web gratuit très populaire, de nombreux site sont réalisé car il s'est imposé comme le plus populaire depuis sa création en 1995. De ce fait de nombreux exemples/tutos et documentations sont disponible.
 
-- Nginx est de plus en plus populaire[3], en 2019 il est même passé devant Apache en terme de popularité. Il est considéré comme un des plus performants¹.
+- Nginx est de plus en plus populaire, en 2019 il est même passé devant Apache en terme de popularité. Il est considéré comme un des plus performants¹.
 
-- Microsoft IIS est un service proposé par Microsoft, il est moins répandu que Apache ou Nginx. Il est tout aussi performant² que ses concurrents mais contrairement à eux, son développement n'est pas open source et son utilisation est limité à Windows[6].
+- Microsoft IIS est un service proposé par Microsoft, il est moins répandu que Apache ou Nginx. Il est tout aussi performant que ses concurrents mais contrairement à eux, son développement n'est pas open source et son utilisation est limité à Windows.
 
 ### Comparatifs des logiciels
 Pour comparer les différentes solution, nous nous sommes basé sur trois critères principaux :
@@ -38,9 +38,9 @@ Ce critère est primordial. Car un service qui ne tournerait pas sur un système
 
 Solution | Prix | Performance | Documentation | Système d'exploitation
 -- | -- | -- | -- | --
-Apache | Gratuit | Mauvaise performance en statique¹, meilleur en dynamique² | Bonne documentation | Linux et Windows
-NGINX | Gratuit | Très bonne performance¹² | Bonne documentation | Linux et Windows
-Microsoft IIS | Gratuit | Performances moyenne³ | documentation officielle par Microsoft | Uniquement Windows
+Apache | Gratuit | Mauvaise performance en statique, meilleur en dynamique | Bonne documentation | Linux et Windows
+NGINX | Gratuit | Très bonne performance | Bonne documentation | Linux et Windows
+Microsoft IIS | Gratuit | Performances moyenne | documentation officielle par Microsoft | Uniquement Windows
 
 <!--EndFragment-->
 
