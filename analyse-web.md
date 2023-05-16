@@ -53,7 +53,7 @@ Microsoft IIS | Gratuit | Performances moyenne | documentation officielle par Mi
 
 ### Arguments supplémentaires
 
-- Apache et sa prise en charges de nombreux modules dont celui de PHP est dans ce projet un atout majeur car il rend l'implémentation de PHP plus simple, de plus l'utilisation de PHP est imposée.
+- Apache et sa prise en charges de nombreux modules dont celui de PHP est dans ce projet un atout majeur car il rend l'implémentation de PHP plus simple, de plus l'utilisation de PHP est imposée. Nous permet aussi de faciliter l'injection de mysql grâce au PHP avec des lignes de commande très simple. 
 
 - Nginx permet de gérer les requêtes bien plus rapidement que ses concurrents ce qui est un atout majeur dans une grande entreprise qui s'attend à de nombreuses visites.
 
