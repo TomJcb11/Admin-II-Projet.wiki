@@ -234,6 +234,13 @@ COPY ./woodytoys_db/mysql.sql /docker-entrypoint-initdb.d/
 
 EXPOSE 3306
 ```
+## Commande à connaitre : pour tester le Web
+
+- _links_ qui prend en paramètre un nom de domaine ou une adresse ip et nous renvoie le contenu de la page web
+
+![image](https://github.com/TomJcb11/Admin-II-Projet/assets/114305455/df42c3b7-5440-43fc-acb2-1e8a037c6c09)
+
+- _curl_ peut aussi fonctionner en prenant le nom de domaine et va renvoyer l'html
 
 ## Maintenance
 ### Ajouter un site web
