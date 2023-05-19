@@ -1,3 +1,6 @@
+Loïc Dero
+HE201912
+
 # 1. Quels sont les biens à protéger?
 Dans le cas d'un service mail publique, les biens à protéger sont : 
 - Les données personnel de l'utilisateur, c'est à dire : leurs adresses, mots de passes, noms...
@@ -42,7 +45,3 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
 # 5. Mise en place des contre-mesures
 
 # 6. ...
-
-
-Loïc Dero
-HE201912
