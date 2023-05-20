@@ -93,7 +93,7 @@ restaurer le service aussi rapidement que possible.
 
 # 5. Choix des contre-mesures : 
 - Pour contrer **les spams** nous allons mettre en place un filtre antispam pour bloquer les mails indésirables et possiblement mal intentionné.
-- Pour contrer ** les attaques man in the middle ** nous allons mettre en place le cryptage TLS afin de rendre les communications impossible à écouter/falsifier.
+- Pour contrer **les attaques man in the middle** nous allons mettre en place le cryptage TLS afin de rendre les communications impossible à écouter/falsifier.
 - Pour contrer **le phishing** nous allons mettre en place des protocoles d'authentification tel que SPF ou DKIM pour renforcer la sécurité des e-mails.
 - Pour contrer **les attaques DDOS** nous allons mettre en place un firewallbien configuré pour aider à filtrer le trafic afin de bloquer les paquets malveillants associés à une attaque DDOS. Nous pouvons également mettre en place une limitation de bande passante afin de limiter l'impacte de l'attaque si elle venait à tout de même déjouer le firewall 
 
