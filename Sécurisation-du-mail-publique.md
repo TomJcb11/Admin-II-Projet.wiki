@@ -97,4 +97,14 @@ restaurer le service aussi rapidement que possible.
 - Pour contrer **le phishing** nous allons mettre en place des protocoles d'authentification tel que SPF ou DKIM pour renforcer la sécurité des e-mails.
 - Pour contrer **les attaques DDOS** nous allons mettre en place un firewallbien configuré pour aider à filtrer le trafic afin de bloquer les paquets malveillants associés à une attaque DDOS. Nous pouvons également mettre en place une limitation de bande passante afin de limiter l'impacte de l'attaque si elle venait à tout de même déjouer le firewall 
 
-# 6. ...
+# 6. Contre mesure : 
+
+
+
+https://www.entrustsolutions.be/fr/solutions-de-certificats/certificats-numeriques/?gad=1&gclid=CjwKCAjw36GjBhAkEiwAKwIWyU7W_FLE4I6WEHU7z9BFnSu9tgLm_94qSJsGlALjzfdn36Tju72-zhoCNxAQAvD_BwE#section-3
+
+https://sectigo.com/ssl-certificates-tls/dv-domain-validation?utm_term=tsl%20certificate&utm_campaign=Sectigo%20Retail_SSL_EMEA&utm_source=adwords&utm_medium=ppc&hsa_acc=9165095309&hsa_cam=6549903306&hsa_grp=112346941670&hsa_ad=604189907472&hsa_src=g&hsa_tgt=kwd-400429832767&hsa_kw=tsl%20certificate&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjw36GjBhAkEiwAKwIWya6tfgdlCJ71Vs9cr2ByKKPgNM3tTjMRlav_p7yu3WuHQOqqiiN9ZhoCp2MQAvD_BwE
+
+https://zerossl.com/go/?gclid=CjwKCAjw36GjBhAkEiwAKwIWyRTKqhdYyWS3CDLKAtl3g_y_EIrWXGeK_R7CMUZ9ah4_SHoRlXWhbRoClcsQAvD_BwE
+
+
