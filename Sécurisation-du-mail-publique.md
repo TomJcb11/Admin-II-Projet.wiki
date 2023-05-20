@@ -9,19 +9,28 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
 
 # 2. Quelles sont les menaces et risque associés ?
 ## Confidentialité : 
-### Nous risquons : 
 - L'espionnage de communication.
 - Le vol d'informations sensible et personnelles.
 
 ## Intégrité : 
-### Nous risquons : 
 - La modification du contenu du mail entre l'envois et la réception.
 - Usurpation d'identité.
 
 ## Disponibilité : 
-### Nous risquons : 
 - Une surcharge du service mail depuis une attaque par déni de service en ciblant le MTA.
 - Une utilisation du MTA comme Open Relay pour spam, ce qui entrainerait un blacklistage de notre MTA.
+
+## En gros: 
+
+Nous devons nous protégé concrètement : 
+
+- **Attaque man in the middle:** Cette attaques est la plus sensible car elle met en péril la sensibilité direct du message, car il est intercepté entre l'envois et la réception. une fois intercepté, l'attaquant peut soit lire le contenu du mail, soit modifier son contenu sans que les deux agents ne le sachent.
+
+- **Attaques par déni de service (DoS) :** Ces attaques ont pour but de surcharger la cible d'un service de requête afin de le rendre indisponible. Ces attaques viennent souvent de l'extérieur, donc dans le cas du service mail, ce sont les MTA qui sont visés. 
+
+- **Le Phishing :** Ces attaques, bien qu'elle n'en soit pas vraiment une, se base sur la naïveté des utilisateurs. Elle consiste à contacter des clients en se faisant passer pour une entreprise et ainsi récolter des informations personnelles sensibles, tel que : des mots de passes, des numéros de cartes de crédit, ...
+
+- **Le Spam :** Cette pratique consiste à  l'envoie conséquent de mail non sollicité, qui pour la plus part, contiennent de la publicité, des offres ou du contenu frauduleux. 
 
 # 3. Tableau récapitulatif : 
 
@@ -33,7 +42,7 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
 | Open Relay pour envoyer du spam et se faire blacklister | Faible | Élevé | Moyenne | Configuration appropriée du serveur de messagerie|
 | DDOS | Faible | Très élevé | Élevé | Politiques de sécurité renforcées |
 
-# 4. Identification des contres mesure à envisagé : 
+# 4. Identification des contres mesure : 
 ### Utilisation d'un MSA pour chiffrer les mails lors de l'envoi :
 
  - Configurer un client de messagerie compatible avec le chiffrement, tel que GPG (GNU Privacy Guard) ou S/MIME.
@@ -82,6 +91,10 @@ Dans le cas d'un service mail publique, les biens à protéger sont :
  - Établir un plan d'intervention en cas d'attaque par déni de service, y compris des mesures pour réduire l'impact, bloquer les sources d'attaque et 
 restaurer le service aussi rapidement que possible.
 
-# 5. Mise en place des contre-mesures
+# 5. Choix des contre-mesures : 
+- Pour contrer **les spams** nous allons mettre en place un filtre antispam pour bloquer les mails indésirables et possiblement mal intentionné.
+- Pour contrer ** les attaques man in the middle ** nous allons mettre en place le cryptage TLS afin de rendre les communications impossible à écouter/falsifier.
+- Pour contrer **le phishing** nous allons mettre en place des protocoles d'authentification tel que SPF ou DKIM pour renforcer la sécurité des e-mails.
+- Pour contrer **les attaques DDOS** nous allons mettre en place un firewallbien configuré pour aider à filtrer le trafic afin de bloquer les paquets malveillants associés à une attaque DDOS. Nous pouvons également mettre en place une limitation de bande passante afin de limiter l'impacte de l'attaque si elle venait à tout de même déjouer le firewall 
 
 # 6. ...
