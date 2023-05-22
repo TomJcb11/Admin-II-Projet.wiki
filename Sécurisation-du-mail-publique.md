@@ -99,7 +99,8 @@ restaurer le service aussi rapidement que possible.
 
 # 6. Contre mesure : 
 
-
+- La première mesure mise en place est notre sécurisation de notre service mail est le protocole `DMARC` (Domain-based Message Authentication, Reporting, and Conformance), nous avons donc mis en place `SPF` (Sender Policy Framework) et `DKIM` (DomainKeys Identified Mail) qui servira à authentifier ou non les mails venant d'une l'entreprise ou non et ainsi éviter le phishing et l'usurpation commercial. Avec DMARC d'implémenté, nous diminuons donc les risques de spoofing, phishing, d'usurpation et d'arnaque en tout genre.
+ 
 
 # Bibliographie : 
 
