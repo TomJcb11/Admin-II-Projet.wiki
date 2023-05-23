@@ -52,6 +52,7 @@ $stmt->execute();					  # Execute la requête SQL" tabindex="0" role="button" st
 
 Nous avons finalement mis `HTTPS` en place il s'agit de la version sécurisé du protocole `HTTP` avec le chiffrement `SSL/TLS`(Secure Sockets Layer/Transport Layer Security) afin de protéger la communication entre le frontend et le serveur web.
 `SSL` et `TLS` fonctionne via des certificats, c'est pourquoi nous déléguons cette gestion à `certbot` qui nous facilite l'automatisation de l'obtention et du renouvellement des certificats `SSL/TLS` gratuits de `Let's Encrypt.`
+Cette mise en place nous 
 
 
 # Source
