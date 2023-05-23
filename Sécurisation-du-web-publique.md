@@ -14,9 +14,9 @@ Les mots de passes de notre base de données ne peuvent pas être mis sur github
 Base de données accéssible par Internet
 Une attaque bruteforce sur la base de données pourrait compromettre les données de l'entreprise. C'est pourquoi il faut restreindre l'accès à la base de données le plus possible. On peut faire cela par la mise en place d'un firewall au niveau de la trusted zone, où se trouve la base de données.
 
-# Moyens mis en place
+# Moyens mit en place
 ## Man in the middle
-On a mis en place des certificats validés par Let's Encrypt.
+On a mit en place des certificats validés par Let's Encrypt.
 
 Installer certbot grâce à la commande <code>apt install certbot</code>
 
