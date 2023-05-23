@@ -101,6 +101,9 @@ restaurer le service aussi rapidement que possible.
 
 - La première mesure mise en place est notre sécurisation de notre service mail est le protocole `DMARC` (Domain-based Message Authentication, Reporting, and Conformance), nous avons donc mis en place `SPF` (Sender Policy Framework) et `DKIM` (DomainKeys Identified Mail) qui servira à authentifier ou non les mails venant d'une l'entreprise ou non et ainsi éviter le phishing et l'usurpation commercial. Avec DMARC d'implémenté, nous diminuons donc les risques de spoofing, phishing, d'usurpation et d'arnaque en tout genre.
 
+![image](https://github.com/TomJcb11/Admin-II-Projet/assets/93133032/01894f25-6b40-4cab-b0d5-4d3b1b7a9906)
+
+
 - le deuxième contre mesure mise en place est l'ajout de sécurité dans nos protocoles `IMAP` et `SMTP` grâce au protocole `TLS`  (Transport Layer Security). L'ajoute de TLS dans nos protocoles de communication de mail va donc ajouter de la sécurité niveau de la confidentialité des données étant donnée que `TLS` chiffre les mails de l'envoies jusqu'à la réception (de bout en bout), ce qui empêche la lecture d'un mail possiblement intercepté. Par la même occasion `TLS` permet aussi d'assurer l'intégrité du message étant donné qu'il n'est pas possible à modifier.
  
 
