@@ -112,4 +112,7 @@ restaurer le service aussi rapidement que possible.
 
 -  Recherche de documtentation sur le protocle TLS sur le [site Zerossl](https://zerossl.com/go/?gclid=CjwKCAjw36GjBhAkEiwAKwIWyRTKqhdYyWS3CDLKAtl3g_y_EIrWXGeK_R7CMUZ9ah4_SHoRlXWhbRoClcsQAvD_BwE), consulté de le 15-05-2023
 
-
+- Informations sur le [DMARC](https://fr.wikipedia.org/wiki/DMARC), consulté le 20-05-2023
+- [DMARC](https://get.ondmarc.redsift.com/ondmarc-fr/?utm_source=google-c&utm_campaign=SAw_OnDMARC_Search_FR&utm_medium=ad&utm_content=DMARC_setup_France&utm_term=dmarc&gad=1&gclid=Cj0KCQjwyLGjBhDKARIsAFRNgW-2598EiNG16nR69SlHHUsFSCw7NP_piSNwkCojX714KM5UKrRinoUaAqI8EALw_wcB), consulté le 20-05-2023
+- Recherche de [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework)
+- Recherche sur [SPF](https://dmarcian.com/what-is-spf/)
