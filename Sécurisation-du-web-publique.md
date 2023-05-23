@@ -48,6 +48,12 @@ $stmt->execute();					  # Execute la requête SQL" tabindex="0" role="button" st
 - Utiliser des secrets dans docker-compose en indiquant le chemin vers les fichiers txt.
 - Supprimer les fichier textes.
 
+## Mesure mise en place : 
+
+Nous avons finalement mis `HTTPS` en place il s'agit de la version sécurisé du protocole `HTTP` avec le chiffrement `SSL/TLS`(Secure Sockets Layer/Transport Layer Security) afin de protéger la communication entre le frontend et le serveur web.
+`SSL` et `TLS` fonctionne via des certificats, c'est pourquoi nous déléguons cette gestion à `certbot` qui nous facilite l'automatisation de l'obtention et du renouvellement des certificats `SSL/TLS` gratuits de `Let's Encrypt.`
+
+
 # Source
 - [How to Protect Against DDoS Attacks. (2022). Retrieved 3 May 2022 ](https://www.freecodecamp.org/news/protect-against-ddos-attacks/)
 - [PHP mysqli prepare() Function. (2022). Retrieved 3 May 2022](https://www.w3schools.com/php/func_mysqli_prepare.asp)
@@ -55,3 +61,4 @@ $stmt->execute();					  # Execute la requête SQL" tabindex="0" role="button" st
 - [Tutorial - Enable HTTPS on Apache [ Step by step ]. (2022). Retrieved 3 May 2022](https://techexpert.tips/apache/enable-https-apache/)
 - [How to enable HTTPS protocol with Apache 2 on Ubuntu 20.04. (2022). Retrieved 3 May 2022](https://www.arubacloud.com/tutorial/how-to-enable-https-protocol-with-apache-2-on-ubuntu-20-04.aspx)
 - [(2022). Retrieved 3 May 2022](https://www.youtube.com/watch?v=Ei-ah2ruEkM)
+- [Certbot](https://certbot.eff.org/)
