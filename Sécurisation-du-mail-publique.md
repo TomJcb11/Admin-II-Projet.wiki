@@ -97,9 +97,11 @@ restaurer le service aussi rapidement que possible.
 - Pour contrer **le phishing** nous allons mettre en place des protocoles d'authentification tel que SPF ou DKIM pour renforcer la sécurité des e-mails.
 - Pour contrer **les attaques DDOS** nous allons mettre en place un firewallbien configuré pour aider à filtrer le trafic afin de bloquer les paquets malveillants associés à une attaque DDOS. Nous pouvons également mettre en place une limitation de bande passante afin de limiter l'impacte de l'attaque si elle venait à tout de même déjouer le firewall 
 
-# 6. Contre mesure : 
+# 6. Mise en place des contres mesures : 
 
 - La première mesure mise en place est notre sécurisation de notre service mail est le protocole `DMARC` (Domain-based Message Authentication, Reporting, and Conformance), nous avons donc mis en place `SPF` (Sender Policy Framework) et `DKIM` (DomainKeys Identified Mail) qui servira à authentifier ou non les mails venant d'une l'entreprise ou non et ainsi éviter le phishing et l'usurpation commercial. Avec DMARC d'implémenté, nous diminuons donc les risques de spoofing, phishing, d'usurpation et d'arnaque en tout genre.
+
+- le deuxième contre mesure mise en place est l'ajout de sécurité dans nos protocoles `IMAP` et `SMTP` grâce au protocole `TLS`  (Transport Layer Security). L'ajoute de TLS dans nos protocoles de communication de mail va donc ajouter de la sécurité niveau de la confidentialité des données étant donnée que `TLS` chiffre les mails de l'envoies jusqu'à la réception (de bout en bout), ce qui empêche la lecture d'un mail possiblement intercepté. Par la même occasion `TLS` permet aussi d'assurer l'intégrité du message étant donné qu'il n'est pas possible à modifier.
  
 
 # Bibliographie : 
