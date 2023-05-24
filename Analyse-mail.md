@@ -1,3 +1,6 @@
+> Loïc Dero
+> HE201912
+
 # 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service : 
 * Gestion des identités utilisateurs : chaque utilisateur doit pouvoir avoir une adresse mail avec un nom d'utilisateur et un mot de passe associé.
 * Stockage des boîtes mails : chaque utilisateur doit avoir une boîte mail pour recevoir et envoyer des mails. Le stockage doit être suffisant pour satisfaire les besoins des utilisateurs.
@@ -43,12 +46,12 @@
 J'ai choisi de travailler avec Postfix et Dovecot pour les services mail.
 - Postfix est la solution la plus logique à intégrer selon sa popularité et sa bonne sécurité. Ce sera notre MTA.
 - Dovecot sera notre solution MDA parfaite qui viendra complémenter parfaitement Posfix ! 
-- Outlook sera notre client mail, simple gratuit et complet, il servira aux employés d'arriver à gérer leurs boîtes mail. 
+- Mozzila Thunderbird sera notre client mail, simple gratuit et complet, il servira aux employés d'arriver à gérer leurs boîtes mail. 
 
 
 # 5. Solution finale :
 
-En conclusion, nous allons implémenter notre propre serveur mail à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Outlook comme client mail ainsi que Postfix et Dovecot comme service mail.
+En conclusion, nous allons implémenter notre propre serveur mail à l'intérieur de l'entreprise Woodytoys et afin de se connecter à celui si, nous allons utilisé Mozzila Thunderbird comme client mail ainsi que Postfix et Dovecot comme service mail.
 
 
 
@@ -65,6 +68,3 @@ En conclusion, nous allons implémenter notre propre serveur mail à l'intérieu
 - Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Postfix](https://fr.wikipedia.org/wiki/Postfix), consulté le 11/03/2023.
 - Page [Wikipédia](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal) de [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), consulté le 11/03/2023.
 
-
-Loïc Dero
-HE201912
