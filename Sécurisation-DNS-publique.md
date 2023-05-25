@@ -19,8 +19,6 @@ Les biens à protéger dans un service DNS peuvent inclure :
 
 # 3. Moyens mis en place
 
-## ajout d'un système de log ou journaux d'activités pour permettre de voir si on constate que trop de traffic indésirable
-
 ## ajout d'un DNSSEC pour crypter le message qui n'est pas déchifrable et donc pas altérable 
 
 La mise en place de DNSSEC (Domain Name System Security Extensions) consiste en plusieurs étapes. Voici les étapes principales :
