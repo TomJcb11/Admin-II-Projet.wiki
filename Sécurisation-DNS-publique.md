@@ -23,6 +23,23 @@ Les biens à protéger dans un service DNS peuvent inclure :
 
 ## ajout d'un DNSSEC pour crypter le message qui n'est pas déchifrable et donc pas altérable 
 
+La mise en place de DNSSEC (Domain Name System Security Extensions) consiste en plusieurs étapes. Voici les étapes principales :
+
+1. Génération des clés cryptographiques : Vous devez générer une paire de clés cryptographiques, une clé de signature de zone (KSK) et une clé de signature de données (ZSK). La clé KSK est utilisée pour signer la clé ZSK. Ces clés sont utilisées pour sécuriser les enregistrements DNS.
+
+2. Configuration du serveur DNS : Vous devez configurer votre serveur DNS pour prendre en charge DNSSEC. Dans l'exemple fourni, la configuration du serveur BIND (Berkeley Internet Name Domain) est montrée. La directive "dnssec-validation yes;" indique que la validation DNSSEC est activée.
+
+3. Signature de la zone DNS : Une fois les clés générées et le serveur DNS configuré, vous devez signer la zone DNS. Cela implique de signer chaque enregistrement de la zone avec la clé ZSK. Dans l'exemple donné, le fichier de zone "m1-2.ephec-ti.be.signed" contient la zone DNS signée.
+
+4. Publication des clés DNSSEC : Les clés KSK et ZSK générées doivent être publiées dans la zone DNS. Cela se fait en ajoutant des enregistrements DNSKEY correspondants à la zone. Dans l'exemple, les enregistrements DNSKEY sont présents dans la zone "m1-2.ephec-ti.be".
+
+5. Ajout des enregistrements RRSIG : Les enregistrements RRSIG sont ajoutés à la zone pour signer numériquement les enregistrements DNS. Ces enregistrements sont créés en utilisant la clé ZSK et sont inclus dans la zone DNS. Dans l'exemple, vous pouvez voir les enregistrements RRSIG pour les enregistrements SOA, NS, MX et TXT.
+
+6. Vérification de la configuration DNSSEC : Une fois les étapes précédentes effectuées, vous pouvez vérifier la configuration DNSSEC à l'aide d'outils de vérification disponibles. Ces outils vérifient si la zone est correctement signée et si les enregistrements DNSSEC sont correctement configurés.
+
+Il est important de noter que la configuration spécifique de DNSSEC peut varier en fonction du serveur DNS utilisé et des outils disponibles. Les étapes ci-dessus fournissent une vue d'ensemble générale du processus de mise en place de DNSSEC.
+
+
 ## (ajout d'Access Control List ACL ) 
 
 à voir si possible dans les délais
