@@ -38,9 +38,5 @@ La mise en place de DNSSEC (Domain Name System Security Extensions) consiste en 
 Il est important de noter que la configuration spécifique de DNSSEC peut varier en fonction du serveur DNS utilisé et des outils disponibles. Les étapes ci-dessus fournissent une vue d'ensemble générale du processus de mise en place de DNSSEC.
 
 
-## (ajout d'Access Control List ACL ) 
-
-à voir si possible dans les délais
-
 
 
